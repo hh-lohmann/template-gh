@@ -5,13 +5,14 @@
     "1": { "0": "Cf. man-pages(7)" },
     "2": { "0": "@:TODO %%SHORT_DESCRIPTION%% like in package.json" }
   },
+  "#5a674af4 package.json": { "0": "@:TODO package.json" },
   "#34487b8f LICENSE": { "0": "@:TODO LICENSE file template",
     "1": { "0": "Cf. #choosealicense-mit"
     }
   },
   "#ef965e05 .gitignore": { "0": "@:TODO .gitignore file template",
-    "1": { "0": "Cf. #github-gitignore-templates"
-    }
+    "1": { "0": "Cf. #github-gitignore-templates" },
+    "#2e3fd52e Git worktrees": { "0": "@:TODO worktrees" }
   },
   "References": { "0": "",
     "#choosealicense-mit": { "0": "Choose a License: MIT License",
