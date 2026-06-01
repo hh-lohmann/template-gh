@@ -1,0 +1,24 @@
+{
+  "i": "ISSUES",
+  "o": "template-js-npm-gh",
+  "#ebc379c9 README": { "0": "@:TODO README.md template",
+    "1": { "0": "Cf. man-pages(7)" },
+    "2": { "0": "@:TODO %%SHORT_DESCRIPTION%% like in package.json" }
+  },
+  "#34487b8f LICENSE": { "0": "@:TODO LICENSE file template",
+    "1": { "0": "Cf. #choosealicense-mit"
+    }
+  },
+  "#ef965e05 .gitignore": { "0": "@:TODO .gitignore file template",
+    "1": { "0": "Cf. #github-gitignore-templates"
+    }
+  },
+  "References": { "0": "",
+    "#choosealicense-mit": { "0": "Choose a License: MIT License",
+      "url": "https://choosealicense.com/licenses/mit/"
+    },
+    "#github-gitignore-templates": { "0": "GitHub: A collection of .gitignore templates",
+      "url": "https://github.com/github/gitignore"
+    }
+  }
+}
