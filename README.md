@@ -1,43 +1,41 @@
-###### %%INTENT%%
-
 <!--???? Derived from template ... (see there for initial values) -->
 <!--???? HTML comments starting with "<!--????" (like the one here) are infos on things  to be inserted / replaced / deleted and may be deleted -->
-<!--???? Terms in capital letters and surrounded by "%%" have to be replaced by content -->
+<!--???? Terms in capital letters and surrounded by "%%" are marking slots to insert information -->
+<!--???? Lines starting with "..." have to be replaced by content or deleted -->
 <!--???? HTML comments starting with "<!--!!!!" and "..." placeholders have to be replaced by content or deleted -->
 <!--???? Unused sections have to be deleted -->
 
+###### %%INTENT%%<!--???? category / purpose / keyword -->
 
 # %%TITLE%%
 
-%%SHORT_DESCRIPTION%% <!--???? = "description" in package.json -->
+%%SHORT_DESCRIPTION%% <!--???? Same as "description" in package.json -->
 
 
 ## Synopsis
 
-...
+... syntax of exposed function(s) / executable(s) and / or short explanation
 
 
 ## Options
 
-...
+... parameters of exposed function(s) / executable(s)
 
 
-## Exit status
+## Exit status /  Return values
 
-...
-
-
-## Return value
-
-...
+... codes / states / data returned by exposed function(s) / executable(s)
+<!--???? for normal program termination, compare "Errors" -->
 
 
 ## Examples
 
-...
+... example calls for exposed function(s) / executable(s)
 
 
 ## Demo
+
+<!--???? Interactive use case(s) for exposed function(s) / executable(s) -->
 
 <!-- ! HTML demo: dev vs. release switch
   * GitHub repo view does not render HTML, so a GitHub Pages view is linked
@@ -53,17 +51,18 @@ See <a aria-description="Release vs. Dev switch = GitHub Pages vs. local file" h
 
 ## Errors
 
-...
+... thrown errors of exposed function(s) / executable(s)
+<!--???? for abnormal program termination, compare "Exit status / Return values" -->
 
 
 ## Caveats
 
-...
+... things that may not work / not work as expected
 
 
-## Description
+## Details
 
-...
+... for deeper understanding what the exposed function(s) / executable(s) and / or short explanation does / do
 
 
 ## Installation
@@ -88,6 +87,8 @@ Pick for your preferred package manager:
 
 
 ## See also
+
+<!--???? To refer to in text for deeper explanation / standards / backgrounds -->
 
 ### ...authors...: ...title...
   * https://the-authors-page.xyz/title
