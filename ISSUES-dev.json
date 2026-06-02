@@ -15,7 +15,7 @@
       "unobstructive": { "0": "@:DONE Should not distract" }
     }
   },
-  "#32e99f99 ISSUES.json": { "0": "@:RUNS ISSUES.json" },
+  "#32e99f99 ISSUES.json": { "0": "@:DONE ISSUES.json" },
   "#5a674af4 package.json": { "0": "@:TODO package.json" },
   "#34487b8f LICENSE": { "0": "@:DONE LICENSE file template",
     "exact test": { "0": "! LICENSE is interpreted by GitHub what requires exact wording except of 'year' / 'author' slots, i.e. otherwise it is not regarded as a license, i.e. only Plaintext format and comments etc. are not possible",
