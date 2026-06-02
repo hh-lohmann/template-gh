@@ -93,7 +93,7 @@ Usage of this file as README.md for actual repo:
 ... parameters of exposed function(s) / executable(s)
 
 
-## Exit status /  Return values
+## Return values
 
 ... codes / states / data returned by exposed function(s) / executable(s)
 <!--???? for normal program termination, compare "Errors" -->
@@ -123,7 +123,7 @@ See <a aria-description="Release vs. Dev switch = GitHub Pages vs. local file" h
 ## Errors
 
 ... thrown errors of exposed function(s) / executable(s)
-<!--???? for abnormal program termination, compare "Exit status / Return values" -->
+<!--???? for abnormal program termination, compare "Return values" -->
 
 
 ## Caveats
