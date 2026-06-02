@@ -124,11 +124,6 @@ See <a aria-description="Release vs. Dev switch = GitHub Pages vs. local file" h
 ... things that may not work / not work as expected
 
 
-## Details
-
-... for deeper understanding what the exposed function(s) / executable(s) and / or short explanation does / do
-
-
 ## Installation
 
 Pick for your preferred package manager:
@@ -148,6 +143,11 @@ Pick for your preferred package manager:
 ```shell
   bun i ...repo-owner.../...project-name...
 ```
+
+
+## Details
+
+... for deeper understanding what the exposed function(s) / executable(s) and / or short explanation does / do
 
 
 ## See also

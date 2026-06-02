@@ -44,6 +44,7 @@
   "#b7c742b8": { "0": "@:DONE Remove section 'Errors'",
     "superfluous": { "0": "Errors to be presented to users => 'Return values', other ways for those to be presented to devs" }
   },
+  "#8a01f3da order": { "0": "@:DONE Section order: 'Details' after 'Installation'" },
   "#9dbef4ac demo": { "0": "@:TODO Outsource explanation for demo release vs. dev switch" },
   "#933de245 default branch main": { "0": "@:DONE Change effective = release branch name to less semantic and usual 'main'",
   "inherited name": { "0": "! Actual repos created with template will get this branch name" },
