@@ -1,23 +1,61 @@
 <!--????
 
-README.md TEMPLATE for GitHub repos
+TEMPLATE for GitHub repos
 
-Part of the GitHub repo template https://github.com/hh-lohmann/template-gh
+Source: https://github.com/hh-lohmann/template-gh
 
-The suggested structure here follows the well established man page schema, see e.g. https://man7.org/linux/man-pages/man7/man-pages.7.html
+The template consists of the files
 
-HTML comments starting with "<!--????" (like this one) are tips / infos and may be deleted.
+  - LICENSE
+    - Should not be deleted - exposing no license may hinder usage
+
+  - .gitignore
+
+  - package.json
+
+  - ISSUES.json
+    - TODO / Task Tracking / Planning for creating / maintaining the actual project
+    - No fixed entry structure, but always programmatically parsable due to being JSON
+
+  - README.md (this file)
+
+Usage of full template:
+
+  - LICENSE:
+    - Replace "...year..." / "...author..." / "...email..." appropriately
+    - "...author..." / "...email..." should match with entries in package.json and "...author / contact..." / "mailto:...@..." in README.md (see below)
+    - ! Any other changes except of verbatim text may make LICENSE invalid
+    - If the given MIT license does not fit: Get alternative from https://choosealicense.com/
+
+  - .gitignore
+    - Add files / patterns
+    - ! Delete predefined files / patterns only if you know what you are doing
+
+  - package.json
+    - Should also be used for "meta information" if no publication for npm is planned
+    - "author" entries should match with "...author..." / "...email..." in LICENSE and "...author / contact..." / "mailto:...@..." in README.md (see below)
+    - "name" entry should match with "subject=...project-name..." in README.md (see below)
+
+  - ISSUES.json
+    - This file is meant for development only, you should delete it from "release" branches
+
+  - README.md (this file)
+    - See below
 
 
-Usage:
+Usage of this file as README.md for actual repo:
 
-- Delete unused sections ("## XY")
+      > The suggested structure here follows the well established man page schema, see e.g. https://man7.org/linux/man-pages/man7/man-pages.7.html
 
-- Replace "..." placeholders, lines starting with them and parts surrounded by them with content or delete them
+      > HTML comments starting with "<!--????" (like this one) are tips / infos and may be deleted.
 
-- "..." placeholders surrounded by "%%" must not be deleted, but always replaced with content
+  - Delete unused sections ("## XY")
 
-- Add sections, change order etc. according to your needs
+  - Replace "..." placeholders, lines starting with them and parts surrounded by them with content or delete them
+
+  - "..." placeholders surrounded by "%%" must not be deleted, but always replaced with content
+
+  - Add sections, change order etc. according to your needs
 
 -->
 
@@ -25,7 +63,7 @@ Usage:
 
 %%SHORT_DESCRIPTION%% <!--???? Same as for "description" in package.json -->
 
-*[...author / contact...](mailto:...@example.com...?subject=...project-name...)*<!--???? Same as for "author" in package.json -->
+*[...author / contact...](mailto:...@...?subject=...project-name...)*<!--???? Same as for "author" in package.json -->
 
 
 ## Synopsis
