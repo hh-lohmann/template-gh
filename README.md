@@ -30,6 +30,7 @@ Usage of full template:
 
   - .gitignore
     - Add files / patterns
+    - ! Note that exclusion for privacy (= not exposing sensitive contents to remotes) has always to be defined per case
     - ! Delete predefined files / patterns only if you know what you are doing
       - Note that superfluous entries are less harmful than missing ones
 
