@@ -35,11 +35,11 @@
   },
   "#bb3ba15d GitHub description": { "0": "@:DONE Set repo description on GitHub",
       "nb": { "0": "Will of course not be inherited by repos built with template" }
-   },
-   "#933de245 default branch main": { "0": "@:DONE Change effective = release branch name to less semantic and usual 'main'",
-    "inherited name": { "0": "! Actual repos created with template will get this branch name" },
-    "worktree -main": { "0": "@:DONE Reflect by worktree subdir '00_wt_release-main' (i.e. suffix '-main')" }
-    },
+  },
+  "#933de245 default branch main": { "0": "@:DONE Change effective = release branch name to less semantic and usual 'main'",
+  "inherited name": { "0": "! Actual repos created with template will get this branch name" },
+  "worktree -main": { "0": "@:DONE Reflect by worktree subdir '00_wt_release-main' (i.e. suffix '-main')" }
+  },
   "References": { "0": "",
     "#choosealicense-mit": { "0": "Choose a License: MIT License",
       "url": "https://choosealicense.com/licenses/mit/"
