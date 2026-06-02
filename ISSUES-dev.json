@@ -29,6 +29,10 @@
     "1": { "0": "Cf. #github-gitignore-templates" },
     "#2e3fd52e Git worktrees": { "0": "@:DONE worktrees => '/00_wt_*'" }
   },
+  "#fd0a3bbe proper template": { "0": "@:DONE Make release repo to proper template on github.com/hh-lohmann",
+    "create repo": { "0": "@:DONE Create empty github.com/hh-lohmann" },
+    "set template": { "0": "@:DONE Define as template via `gh repo edit --template`" }
+  },
   "References": { "0": "",
     "#choosealicense-mit": { "0": "Choose a License: MIT License",
       "url": "https://choosealicense.com/licenses/mit/"
