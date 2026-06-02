@@ -10,10 +10,10 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/...repo-owner.../...repo-name....git"
+    "url": "git+https://github.com/...repo-owner.../...project-name....git"
   },
-  "bugs": "https://github.com/...repo-owner.../...repo-name.../issues",
-  "homepage": "https://...repo-owner....github.io//...repo-name...",
+  "bugs": "https://github.com/...repo-owner.../...project-name.../issues",
+  "homepage": "https://...repo-owner....github.io//...project-name...",
   "type": "module",
   "exports": {
     "types": "./types.d.ts",
