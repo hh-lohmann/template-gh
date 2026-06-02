@@ -35,8 +35,10 @@ Usage of full template:
 
   - package.json
     - Should also be used for "meta information" if no publication for npm is planned
-    - Replace "..." placeholders with content or delete the respective entry
     - "name" entry should match with "...project-name..." in ISSUES.json and in README.md (see below)
+    - Replace "..." placeholders with content or delete the respective entry
+      - Replace "...project-name..." with the value you have set for the "name" entry
+      - Replace "...repo-owner..." with the GitHub user / organisation that hosts the repo
     - "author.name" should match with "...author..." in LICENSE and "...author / contact..." in README.md (see below)
     - "author.email" should match with "...email..." in LICENSE and "...email..." in README.md (see below)
     - "license" has to be adjusted if "MIT" is not appropriate (see LICENSE)
@@ -135,19 +137,19 @@ See <a aria-description="Release vs. Dev switch = GitHub Pages vs. local file" h
 Pick for your preferred package manager:
 
 ```shell
-  npm i ...package-source...
+  npm i ...repo-owner.../...project-name...
 ```
 
 ```shell
-  pnpm i ...package-source...
+  pnpm i ...repo-owner.../...project-name...
 ```
 
 ```shell
-  yarn add ...package-source...
+  yarn add ...repo-owner.../...project-name...
 ```
 
 ```shell
-  bun i ...package-source...
+  bun i ...repo-owner.../...project-name...
 ```
 
 
