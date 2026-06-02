@@ -96,7 +96,6 @@ Usage of this file as README.md for actual repo:
 ## Return values
 
 ... codes / states / data returned by exposed function(s) / executable(s)
-<!--???? for normal program termination, compare "Errors" -->
 
 
 ## Examples
@@ -118,12 +117,6 @@ Usage of this file as README.md for actual repo:
   * Unfortunately GitHub repo view displays "<script>" tags and their contents as literal content (for security), so the JavaScript here has to be pressed into an "onclick"
 -->
 See <a aria-description="Release vs. Dev switch = GitHub Pages vs. local file" href="https://...repo-owner....github.io/...project-name.../demo.html" onclick="if( location.hostname.replace( /\d/g, '' ).replaceAll( '.', '' ) === '' || location.hostname === 'localhost' ){ this.href='./demo.html'; alert( 'Dev environment detected - switching to local version' ); }">demo.html</a>
-
-
-## Errors
-
-... thrown errors of exposed function(s) / executable(s)
-<!--???? for abnormal program termination, compare "Return values" -->
 
 
 ## Caveats
