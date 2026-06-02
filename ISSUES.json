@@ -16,9 +16,13 @@
     }
   },
   "#5a674af4 package.json": { "0": "@:TODO package.json" },
-  "#34487b8f LICENSE": { "0": "@:TODO LICENSE file template",
-    "1": { "0": "Cf. #choosealicense-mit"
-    }
+  "#34487b8f LICENSE": { "0": "@:DONE LICENSE file template",
+    "exact test": { "0": "! LICENSE is interpreted by GitHub what requires exact wording except of 'year' / 'author' slots, i.e. otherwise it is not regarded as a license, i.e. only Plaintext format and comments etc. are not possible",
+      "plaintext only": { "0": "I.e. only Plaintext format and comments etc. are not possible" },
+      "makes sense": { "0": "=> Note: Prohibiting slightest changes of legal relevant text makes sense" }
+    },
+    "use MIT": { "0": "@:DONE MIT => #choosealicense-mit" },
+    "plaintext": { "0": "! Plaintext, not Markdown" }
   },
   "#ef965e05 .gitignore": { "0": "@:TODO .gitignore file template",
     "1": { "0": "Cf. #github-gitignore-templates" },
