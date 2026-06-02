@@ -25,9 +25,9 @@
     "use MIT": { "0": "@:DONE MIT => #choosealicense-mit" },
     "plaintext": { "0": "! Plaintext, not Markdown" }
   },
-  "#ef965e05 .gitignore": { "0": "@:TODO .gitignore file template",
+  "#ef965e05 .gitignore": { "0": "@:DONE .gitignore file template",
     "1": { "0": "Cf. #github-gitignore-templates" },
-    "#2e3fd52e Git worktrees": { "0": "@:TODO worktrees" }
+    "#2e3fd52e Git worktrees": { "0": "@:DONE worktrees => '/00_wt_*'" }
   },
   "References": { "0": "",
     "#choosealicense-mit": { "0": "Choose a License: MIT License",
