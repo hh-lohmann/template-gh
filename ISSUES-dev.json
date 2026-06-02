@@ -37,6 +37,10 @@
       "nb": { "0": "Will of course not be inherited by repos built with template" }
   },
   "#d72ef1c7 author link": { "0": "@:DONE Fix README: author mail string back to Markdown link instead of HTML link: GitHub repo view cuts off '?subject' for HTML links, but leave it OK for Markdown links" },
+  "#8cc6088b": { "0": "@:DONE 'Exit status /  Return values' => 'Return values'",
+    "superfluous": { "0": "No need to differentiate in modern programming" },
+    "confusing": { "0": "'Exit status' may sound confusing today" }
+  },
   "#9dbef4ac demo": { "0": "@:TODO Outsource explanation for demo release vs. dev switch" },
   "#933de245 default branch main": { "0": "@:DONE Change effective = release branch name to less semantic and usual 'main'",
   "inherited name": { "0": "! Actual repos created with template will get this branch name" },
