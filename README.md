@@ -34,10 +34,12 @@ Usage of full template:
   - package.json
     - Should also be used for "meta information" if no publication for npm is planned
     - "author" entries should match with "...author..." / "...email..." in LICENSE and "...author / contact..." / "mailto:...@..." in README.md (see below)
-    - "name" entry should match with "subject=...project-name..." in README.md (see below)
+    - "name" entry should match with "...project-name..." in ISSUES.json and in README.md (see below)
 
   - ISSUES.json
-    - This file is meant for development only, you should delete it from "release" branches
+    - Keep the entry `"i": "ISSUES"` meaning "is an ISSUES files"
+    - Replace "...project-name..." for "o" (meaning "ISSUES on") identically to the "name" entry of package.json and "...project-name..." in README.md (see below)
+    - Note that this file is meant for development only, you should delete it from "release" branches
 
   - README.md (this file)
     - See below
