@@ -1,9 +1,25 @@
-<!--???? Derived from template ... (see there for initial values) -->
-<!--???? HTML comments starting with "<!--????" (like the one here) are infos on things  to be inserted / replaced / deleted and may be deleted -->
-<!--???? Terms in capital letters and surrounded by "%%" are marking slots to insert information -->
-<!--???? Lines starting with "..." have to be replaced by content or deleted -->
-<!--???? HTML comments starting with "<!--!!!!" and "..." placeholders have to be replaced by content or deleted -->
-<!--???? Unused sections have to be deleted -->
+<!--????
+
+README.md TEMPLATE for GitHub repos
+
+Part of the GitHub repo template https://github.com/hh-lohmann/template-gh
+
+The suggested structure here follows the well established man page schema, see e.g. https://man7.org/linux/man-pages/man7/man-pages.7.html
+
+HTML comments starting with "<!--????" (like this one) are tips / infos and may be deleted.
+
+
+Usage:
+
+- Delete unused sections ("## XY")
+
+- Replace "..." placeholders or lines starting with it by content or delete them
+
+- "..." placeholders surrounded by "%%" must not be deleted, but always replaced with content
+
+- Add sections, change order etc. according to your needs
+
+-->
 
 ###### %%INTENT%%<!--???? category / purpose / keyword -->
 

@@ -2,8 +2,10 @@
   "i": "ISSUES",
   "o": "template-js-npm-gh",
   "#ebc379c9 README": { "0": "@:RUNS README.md template",
-    "1": { "0": "Cf. man-pages(7)" },
-    "2": { "0": "@:TODO %%SHORT_DESCRIPTION%% like in package.json" }
+    "'create-' script ready": { "0": "Maximum simple = predictable structure for straightforward consumption by 'create-' scripts" },
+    "structure like man page": { "0": "Cf. man-pages(7)" },
+    "'intent' by create": { "0": "'###### INTENT' header not in template, but as part of 'create-' scripts using the template" },
+    "2": { "0": "@:DONE %%SHORT_DESCRIPTION%% like in package.json" }
   },
   "#5a674af4 package.json": { "0": "@:TODO package.json" },
   "#34487b8f LICENSE": { "0": "@:TODO LICENSE file template",
