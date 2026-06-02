@@ -88,12 +88,12 @@ Usage of this file as README.md for actual repo:
 ... syntax of exposed function(s) / executable(s) and / or short explanation
 
 
-## Options
+## Parameters
 
 ... parameters of exposed function(s) / executable(s)
 
 
-## Return values
+## Returns
 
 ... codes / states / data returned by exposed function(s) / executable(s)
 
