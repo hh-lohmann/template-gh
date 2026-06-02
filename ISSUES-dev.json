@@ -40,6 +40,7 @@
   "inherited name": { "0": "! Actual repos created with template will get this branch name" },
   "worktree -main": { "0": "@:DONE Reflect by worktree subdir '00_wt_release-main' (i.e. suffix '-main')" }
   },
+  "#d72507e8 improve": { "0": "@:DONE Improvements from usage experience" },
   "References": { "0": "",
     "#choosealicense-mit": { "0": "Choose a License: MIT License",
       "url": "https://choosealicense.com/licenses/mit/"
