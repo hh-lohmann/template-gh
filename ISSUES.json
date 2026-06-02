@@ -9,10 +9,10 @@
     "structure like man page": { "0": "Cf. man-pages(7)" },
     "'intent' by create": { "0": "'###### INTENT' header not in template, but by #create-project-gh" },
     "short description": { "0": "@:DONE %%SHORT_DESCRIPTION%% like in package.json" },
-    "author": { "0": "@:TODO Slot for author + email",
+    "author": { "0": "@:DONE Slot for author / contact + email",
       "distinction and contact": { "0": "Not for praising, but e.g. to distinguish similar approaches by different people and for quick contacting" },
-      "mail subject": { "0": "@:TODO Prefilled mail subject: project name" },
-      "unobstructive": { "0": "@:TODO Should not distract" }
+      "mail subject": { "0": "@:DONE Prefilled mail subject: project name" },
+      "unobstructive": { "0": "@:DONE Should not distract" }
     }
   },
   "#5a674af4 package.json": { "0": "@:TODO package.json" },

@@ -13,7 +13,7 @@ Usage:
 
 - Delete unused sections ("## XY")
 
-- Replace "..." placeholders or lines starting with it by content or delete them
+- Replace "..." placeholders, lines starting with them and parts surrounded by them with content or delete them
 
 - "..." placeholders surrounded by "%%" must not be deleted, but always replaced with content
 
@@ -21,11 +21,11 @@ Usage:
 
 -->
 
-###### %%INTENT%%<!--???? category / purpose / keyword -->
-
 # %%TITLE%%
 
-%%SHORT_DESCRIPTION%% <!--???? Same as "description" in package.json -->
+%%SHORT_DESCRIPTION%% <!--???? Same as for "description" in package.json -->
+
+*[...author / contact...](mailto:...@example.com...?subject=...project-name...)*<!--???? Same as for "author" in package.json -->
 
 
 ## Synopsis
@@ -104,8 +104,8 @@ Pick for your preferred package manager:
 
 ## See also
 
-<!--???? To refer to in text for deeper explanation / standards / backgrounds -->
+<!--???? Source to refer to in text by GFM Markdown internal links (cf. https://github.github.com/gfm/) -->
 
 ### ...authors...: ...title...
-  * https://the-authors-page.xyz/title
+  * ...https://the-authors-page.xyz/title...
 
