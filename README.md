@@ -80,7 +80,7 @@ Usage of this file as README.md for actual repo:
 
 ...description...
 
-*<a href="mailto:...email...?subject=...project-name...">...author... &lt;...email...&gt;</a>*
+*[...author... &lt;...email...&gt;](mailto:...email...?subject=...project-name...)*
 
 
 ## Synopsis
