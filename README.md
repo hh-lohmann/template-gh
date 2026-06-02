@@ -23,18 +23,27 @@ Usage of full template:
 
   - LICENSE:
     - Replace "...year..." / "...author..." / "...email..." appropriately
-    - "...author..." / "...email..." should match with entries in package.json and "...author / contact..." / "mailto:...@..." in README.md (see below)
+    - "...author..." should match with "author.name" in package.json and "...author / contact..." in README.md (see below)
+    - "...email..." should match with "author.email" in package.json and "...email..." in README.md (see below)
     - ! Any other changes except of verbatim text may make LICENSE invalid
     - If the given MIT license does not fit: Get alternative from https://choosealicense.com/
 
   - .gitignore
     - Add files / patterns
     - ! Delete predefined files / patterns only if you know what you are doing
+      - Note that superfluous entries are less harmful than missing ones
 
   - package.json
     - Should also be used for "meta information" if no publication for npm is planned
-    - "author" entries should match with "...author..." / "...email..." in LICENSE and "...author / contact..." / "mailto:...@..." in README.md (see below)
+    - Replace "..." placeholders with content or delete the respective entry
     - "name" entry should match with "...project-name..." in ISSUES.json and in README.md (see below)
+    - "author.name" should match with "...author..." in LICENSE and "...author / contact..." in README.md (see below)
+    - "author.email" should match with "...email..." in LICENSE and "...email..." in README.md (see below)
+    - "license" has to be adjusted if "MIT" is not appropriate (see LICENSE)
+    - "homepage" is predefined for the GitHub Pages rendering of the actual project since rich documentation often collides with the (sensible) restrictions in GitHub's repo view, so the Pages rendering is ofter the better entrance
+    - Adjust defaults for "type" and "exports" if necessary
+    - ! Delete predefined entries only if you know what you are doing
+      - Note that superfluous entries are less harmful than missing ones
 
   - ISSUES.json
     - Keep the entry `"i": "ISSUES"` meaning "is an ISSUES files"
@@ -65,7 +74,7 @@ Usage of this file as README.md for actual repo:
 
 %%SHORT_DESCRIPTION%% <!--???? Same as for "description" in package.json -->
 
-*[...author / contact...](mailto:...@...?subject=...project-name...)*<!--???? Same as for "author" in package.json -->
+*[...author / contact...](mailto:...email...?subject=...project-name...)*<!--???? Same as for "author" in package.json -->
 
 
 ## Synopsis
