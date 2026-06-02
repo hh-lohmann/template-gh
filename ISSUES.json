@@ -1,6 +1,9 @@
 {
   "i": "ISSUES",
-  "o": "template-js-npm-gh",
+  "o": "template-gh",
+  "#75ab9293 rename to template-gh": { "0": "@:DONE Rename from 'template-js-npm-gh' to 'template-gh",
+    "generalization": { "0": "Slight concept change: maximum general template to be refined to 'JS', 'npm' etc. by #create-project-gh" }
+  },
   "#ebc379c9 README": { "0": "@:RUNS README.md template",
     "'create-' script ready": { "0": "Maximum simple = predictable structure for straightforward consumption by 'create-' scripts" },
     "structure like man page": { "0": "Cf. man-pages(7)" },
