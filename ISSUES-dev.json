@@ -33,6 +33,9 @@
     "create repo": { "0": "@:DONE Create empty github.com/hh-lohmann" },
     "set template": { "0": "@:DONE Define as template via `gh repo edit --template`" }
   },
+  "#bb3ba15d GitHub description": { "0": "@:DONE Set repo description on GitHub",
+      "nb": { "0": "Will of course not be inherited by repos built with template" }
+   },
   "References": { "0": "",
     "#choosealicense-mit": { "0": "Choose a License: MIT License",
       "url": "https://choosealicense.com/licenses/mit/"
