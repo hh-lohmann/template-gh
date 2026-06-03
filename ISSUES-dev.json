@@ -59,5 +59,8 @@
     "#github-gitignore-templates": { "0": "GitHub: A collection of .gitignore templates",
       "url": "https://github.com/github/gitignore"
     }
+  },
+  "#55f7c1eb naming": { "0": "@:DONE Section name 'See also' => 'References'",
+    "reason": { "0": "'References' more neutral / general" }
   }
 }
