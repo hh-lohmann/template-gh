@@ -67,5 +67,13 @@
     "downgrade": { "0": "@:DONE Downgrade Yarn in list to mark as special case" }
   },
   "#a5e685f3 cli vs. lib": { "0": "@:DONE Distinguish: project is CLI vs. library" },
-  "#94834024 section caution": { "0": "@:DONE Section 'Caution' if risky things are possible or implied" }
+  "#94834024 section caution": { "0": "@:DONE Section 'Caution' if risky things are possible or implied" },
+  "#a420c14f pages jekyll": { "0": "@:TODO Minimal Jekyll environment for GitHub Pages",
+    "reason": { "0": "Still the least complicated way for controlling HTML in Pages that is handled specially in repo view" },
+    "minimal": { "0": "@:TODO Maximum minimal: getting rid of added repo name header and uniform structure allowing for single centralized script to create endpacer, toc, link to repo view or whatever",
+      "single centralized script": { "0": "@:TODO ...",
+        "reason": { "0": "Easiest way for updating things on all pages" }
+      }
+    }
+  }
 }
