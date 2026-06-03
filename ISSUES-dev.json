@@ -68,9 +68,9 @@
   },
   "#a5e685f3 cli vs. lib": { "0": "@:DONE Distinguish: project is CLI vs. library" },
   "#94834024 section caution": { "0": "@:DONE  README: section 'Caution' if risky things are possible or implied" },
-  "#a420c14f pages jekyll": { "0": "@:TODO Minimal Jekyll environment for GitHub Pages",
+  "#a420c14f pages jekyll": { "0": "@:DONE Minimal Jekyll environment for GitHub Pages => #gh-pages-minimal-layout",
     "reason": { "0": "Still the least complicated way for controlling HTML in Pages that is handled specially in repo view" },
-    "minimal": { "0": "@:TODO Maximum minimal: getting rid of added repo name header and uniform structure allowing for +#537a7f74 single centralized rendering script" }
+    "minimal": { "0": "@:DONE Maximum minimal: getting rid of added repo name header and uniform structure allowing for +#537a7f74 single centralized rendering script" }
   },
   "#537a7f74 rendering script": { "0": "@:TODO Centralized rendering script for endspacer, TOC, link to repo view and whatever to apply quickly",
     "dom over layout": { "0": "Manipulating DOM of loaded page is easier than fiddling with Jekyll / Liquid layouts",
