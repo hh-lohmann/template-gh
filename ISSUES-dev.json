@@ -66,5 +66,6 @@
   "#900ce936 yarn": { "0": "@:DONE Info on installing with Yarn: details may depend on Yarn version",
     "downgrade": { "0": "@:DONE Downgrade Yarn in list to mark as special case" }
   },
-  "#a5e685f3 cli vs. lib": { "0": "@:DONE Distinguish: project is CLI vs. library" }
+  "#a5e685f3 cli vs. lib": { "0": "@:DONE Distinguish: project is CLI vs. library" },
+  "#94834024 section caution": { "0": "@:DONE Section 'Caution' if risky things are possible or implied" }
 }

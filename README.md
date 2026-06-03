@@ -83,6 +83,11 @@ Usage of this file as README.md for actual repo:
 *[...author... &lt;...email...&gt;](mailto:...email...?subject=...project-name...)*
 
 
+## Caution
+
+**... special warning if exposed function(s) / executable(s) may allow / imply risky things like changing or using sensitive settings like credentials**
+
+
 ## Synopsis
 
 <!--???? ! library vs. cli -->
