@@ -64,7 +64,7 @@ Usage of this file as README.md for actual repo:
 
       > The suggested structure here follows the well established man page schema, see e.g. https://man7.org/linux/man-pages/man7/man-pages.7.html
 
-      > HTML comments starting with "<!--????" (like this one) are tips / infos and may be deleted.
+      > HTML comments starting with "<!--????" (like this one) are tips / infos and may be deleted (other comments may be literal parts of the template)
 
   - Delete unused sections ("## XY")
 
