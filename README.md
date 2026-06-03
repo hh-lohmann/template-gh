@@ -141,7 +141,7 @@ See <a aria-description="Release vs. Dev switch = GitHub Pages vs. local file" h
 > *Note that only `i some_package` acts like an alias for `add some_package` (while "i" alone without a "some_package" parameter would (re)install the dependencies defined in your package.json) and that Yarn stopped to follow this convention (see below)*
 
 <!--???? cli, else delete -->
-CLIs should be installed systemwide ("global"). Strip off the `-g` parameter to explicitly retrict to a project bounded usage.
+CLIs should be installed systemwide ("global"). Strip off the `-g` parameter to explicitly restrict to a project bounded usage.
 
 Pick for your preferred package manager:
 
