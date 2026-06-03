@@ -5,7 +5,7 @@
     "generalization": { "0": "Slight concept change: maximum general template to be refined to 'JS', 'npm' etc. by #create-project-gh" }
   },
   "#ebc379c9 README": { "0": "@:DONE README.md template",
-    "script ready": { "0": "Maximum simple = predictable structure for straightforward consumption by #create-project-gh" },
+    "script-ready": { "0": "Maximum simple = predictable structure for straightforward consumption by #create-project-gh" },
     "structure like man page": { "0": "Cf. man-pages(7)" },
     "'intent' by create": { "0": "'###### INTENT' header not in template, but by #create-project-gh" },
     "short description": { "0": "@:DONE %%SHORT_DESCRIPTION%% like in package.json" },
@@ -44,8 +44,8 @@
   "#b7c742b8": { "0": "@:DONE Remove section 'Errors'",
     "superfluous": { "0": "Errors to be presented to users => 'Return values', other ways for those to be presented to devs" }
   },
-  "#8a01f3da order": { "0": "@:DONE Section order: 'Details' after 'Installation'" },
-  "#a4dc8332 naming": { "0": "@:DONE Section names more modern with JSDoc terms: 'Options' => 'Parameters', 'Return values' => 'Returns'"},
+  "#8a01f3da order": { "0": "@:DONE  README: section order: 'Details' after 'Installation'" },
+  "#a4dc8332 naming": { "0": "@:DONE  README: section names more modern with JSDoc terms: 'Options' => 'Parameters', 'Return values' => 'Returns'"},
   "#9dbef4ac demo": { "0": "@:TODO Outsource explanation for demo release vs. dev switch" },
   "#933de245 default branch main": { "0": "@:DONE Change effective = release branch name to less semantic and usual 'main'",
   "inherited name": { "0": "! Actual repos created with template will get this branch name" },
@@ -60,20 +60,30 @@
       "url": "https://github.com/github/gitignore"
     }
   },
-  "#55f7c1eb naming": { "0": "@:DONE Section name 'See also' => 'References'",
+  "#55f7c1eb naming": { "0": "@:DONE  README: section name 'See also' => 'References'",
     "reason": { "0": "'References' more neutral / general" }
   },
   "#900ce936 yarn": { "0": "@:DONE Info on installing with Yarn: details may depend on Yarn version",
     "downgrade": { "0": "@:DONE Downgrade Yarn in list to mark as special case" }
   },
   "#a5e685f3 cli vs. lib": { "0": "@:DONE Distinguish: project is CLI vs. library" },
-  "#94834024 section caution": { "0": "@:DONE Section 'Caution' if risky things are possible or implied" },
+  "#94834024 section caution": { "0": "@:DONE  README: section 'Caution' if risky things are possible or implied" },
   "#a420c14f pages jekyll": { "0": "@:TODO Minimal Jekyll environment for GitHub Pages",
     "reason": { "0": "Still the least complicated way for controlling HTML in Pages that is handled specially in repo view" },
-    "minimal": { "0": "@:TODO Maximum minimal: getting rid of added repo name header and uniform structure allowing for single centralized script to create endpacer, toc, link to repo view or whatever",
-      "single centralized script": { "0": "@:TODO ...",
-        "reason": { "0": "Easiest way for updating things on all pages" }
-      }
-    }
+    "minimal": { "0": "@:TODO Maximum minimal: getting rid of added repo name header and uniform structure allowing for +#537a7f74 single centralized rendering script" }
+  },
+  "#537a7f74 rendering script": { "0": "@:TODO Centralized rendering script for endspacer, TOC, link to repo view and whatever to apply quickly",
+    "dom over layout": { "0": "Manipulating DOM of loaded page is easier than fiddling with Jekyll / Liquid layouts",
+      "1": { "0": "Of course Jekyll / Liquid layouts would be the better place for elaborated single instances" }
+    },
+    "implies": { "0": "Works best with minimal +#a420c14f base layout" }
+  },
+  "#70928530": { "0": "@:TODO README: section 'LICENSE'",
+    "reason": { "0": "Only GitHub repo view displays license automated" },
+    "link": { "0": "@:FAIL Link to file LICENSE => leads to file download, not display" },
+    "Pages only": { "0": "@:SKIP Only in Pages view => if just link then OK also in repo view" }
+  },
+  "#91cba3a4 pages language": { "0": "@:TODO Option: site language if not 'en'",
+    "for Pages": { "0": "@:TODO In '_config.yml' to be used by Pages / Jekyll" }
   }
 }
