@@ -137,11 +137,13 @@ Pick for your preferred package manager:
 ```
 
 ```shell
-  yarn add ...repo-owner.../...project-name...
+  bun i ...repo-owner.../...project-name...
 ```
 
 ```shell
-  bun i ...repo-owner.../...project-name...
+  # With Yarn you should double check docs for your and / or
+  # current Yarn version
+  yarn add ...repo-owner.../...project-name...
 ```
 
 

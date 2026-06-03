@@ -62,5 +62,8 @@
   },
   "#55f7c1eb naming": { "0": "@:DONE Section name 'See also' => 'References'",
     "reason": { "0": "'References' more neutral / general" }
-  }
+  },
+  "#900ce936 yarn": { "0": "@:DONE Info on installing with Yarn: details may depend on Yarn version",
+    "downgrade": { "0": "@:DONE Downgrade Yarn in list to mark as special case" }
+   }
 }
