@@ -5,7 +5,7 @@
     "#75ab9293 rename to template-gh": { "0": "@:DONE Rename from 'template-js-npm-gh' to 'template-gh",
     "generalization": { "0": "Slight concept change: maximum general template to be refined to 'JS', 'npm' etc. by #create-project-gh" }
     },
-    "#537a7f74 rendering script": { "0": "@:MOVE Centralized rendering script/s => #gh-pages-minimal-layout (cf. #a420c14f)",
+    "#537a7f74 rendering script": { "0": "@:MOVE Separated rendering script/s => #gh-pages-minimal-layout (cf. #a420c14f)",
       "purpose": { "0": "Endspacer, TOC, link to repo view and whatever to apply quickly" },
       "not here": { "0": "Not possible in README.md: HTML script tags in Markdown are rendered as literal text in GitHub repo view (presumably for security)" }
     }
