@@ -76,7 +76,11 @@
     "dom over layout": { "0": "Manipulating DOM of loaded page is easier than fiddling with Jekyll / Liquid layouts",
       "1": { "0": "Of course Jekyll / Liquid layouts would be the better place for elaborated single instances" }
     },
-    "implies": { "0": "Works best with minimal +#a420c14f base layout" }
+    "implies": { "0": "Works best with minimal +#a420c14f base layout" },
+    "hook": { "0": "@:TODO Hook should be set in #gh-pages-minimal-layout, not here" }
+  },
+  "#35d9b56d": { "0": "@:TODO Keep usable for npm",
+    "npm compatibility": { "0": "@:TODO Check: what could be incompatibile with npm?" }
   },
   "#70928530": { "0": "@:TODO README: section 'LICENSE'",
     "reason": { "0": "Only GitHub repo view displays license automated" },
