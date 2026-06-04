@@ -1,57 +1,90 @@
 {
   "i": "ISSUES-dev",
   "o": "template-gh",
-  "#75ab9293 rename to template-gh": { "0": "@:DONE Rename from 'template-js-npm-gh' to 'template-gh",
+  "concepts": { "0": "@:RUNS Concepts",
+    "#75ab9293 rename to template-gh": { "0": "@:DONE Rename from 'template-js-npm-gh' to 'template-gh",
     "generalization": { "0": "Slight concept change: maximum general template to be refined to 'JS', 'npm' etc. by #create-project-gh" }
-  },
-  "#ebc379c9 README": { "0": "@:DONE README.md template",
-    "script-ready": { "0": "Maximum simple = predictable structure for straightforward consumption by #create-project-gh" },
-    "structure like man page": { "0": "Cf. man-pages(7)" },
-    "'intent' by create": { "0": "'###### INTENT' header not in template, but by #create-project-gh" },
-    "short description": { "0": "@:DONE %%SHORT_DESCRIPTION%% like in package.json" },
-    "author": { "0": "@:DONE Slot for author / contact + email",
-      "distinction and contact": { "0": "Not for praising, but e.g. to distinguish similar approaches by different people and for quick contacting" },
-      "mail subject": { "0": "@:DONE Prefilled mail subject: project name" },
-      "unobstructive": { "0": "@:DONE Should not distract" }
+    },
+    "#537a7f74 rendering script": { "0": "@:MOVE Centralized rendering script/s => #gh-pages-minimal-layout (cf. #a420c14f",
+      "purpose": { "0": "Endspacer, TOC, link to repo view and whatever to apply quickly" },
+      "not here": { "0": "Not possible in README.md: HTML script tags in Markdown are rendered as literal text in GitHub repo view (presumably for security)" }
     }
   },
-  "#32e99f99 ISSUES.json": { "0": "@:DONE ISSUES.json" },
-  "#5a674af4 package.json": { "0": "@:DONE package.json" },
-  "#34487b8f LICENSE": { "0": "@:DONE LICENSE file template",
-    "exact test": { "0": "! LICENSE is interpreted by GitHub what requires exact wording except of 'year' / 'author' slots, i.e. otherwise it is not regarded as a license, i.e. only Plaintext format and comments etc. are not possible",
-      "plaintext only": { "0": "I.e. only Plaintext format and comments etc. are not possible" },
-      "makes sense": { "0": "=> Note: Prohibiting slightest changes of legal relevant text makes sense" }
+  "files": { "0": "@:DONE Template files",
+    "#ebc379c9 README": { "0": "@:DONE README.md template",
+      "script-ready": { "0": "Maximum simple = predictable structure for straightforward consumption by #create-project-gh" },
+      "structure like man page": { "0": "Cf. man-pages(7)" },
+      "'intent' by create": { "0": "'###### INTENT' header not in template, but by #create-project-gh" },
+      "short description": { "0": "@:DONE %%SHORT_DESCRIPTION%% like in package.json" },
+      "author": { "0": "@:DONE Slot for author / contact + email",
+        "distinction and contact": { "0": "Not for praising, but e.g. to distinguish similar approaches by different people and for quick contacting" },
+        "mail subject": { "0": "@:DONE Prefilled mail subject: project name" },
+        "unobstructive": { "0": "@:DONE Should not distract" }
+      },
+      "#d72ef1c7 author link": { "0": "@:DONE Fix README: author mail string back to Markdown link instead of HTML link: GitHub repo view cuts off '?subject' for HTML links, but leave it OK for Markdown links" },
+      "#8cc6088b": { "0": "@:DONE 'Exit status /  Return values' => 'Return values'",
+        "superfluous": { "0": "No need to differentiate in modern programming" },
+        "confusing": { "0": "'Exit status' may sound confusing today" }
+      },
+      "#b7c742b8": { "0": "@:DONE Remove section 'Errors'",
+        "superfluous": { "0": "Errors to be presented to users => 'Return values', other ways for those to be presented to devs" }
+      },
+      "#8a01f3da order": { "0": "@:DONE  README: section order: 'Details' after 'Installation'" },
+      "#a4dc8332 naming": { "0": "@:DONE  README: section names more modern with JSDoc terms: 'Options' => 'Parameters', 'Return values' => 'Returns'"},
+      "#9dbef4ac demo": { "0": "@:TODO Outsource explanation for demo release vs. dev switch" },
+      "#55f7c1eb naming": { "0": "@:DONE  README: section name 'See also' => 'References'",
+        "reason": { "0": "'References' more neutral / general" }
+      },
+      "#900ce936 yarn": { "0": "@:DONE Info on installing with Yarn: details may depend on Yarn version",
+        "downgrade": { "0": "@:DONE Downgrade Yarn in list to mark as special case" }
+      },
+      "#a5e685f3 cli vs. lib": { "0": "@:DONE Distinguish: project is CLI vs. library" },
+      "#94834024 section caution": { "0": "@:DONE  README: section 'Caution' if risky things are possible or implied" },
+      "#73cd5fae pages switch": { "0": "@:DONE Direct link to GitHub Pages version for better UI" },
+      "#70928530": { "0": "@:TODO README: section 'LICENSE'",
+        "reason": { "0": "Only GitHub repo view displays license automated" },
+        "link": { "0": "@:FAIL Link to file LICENSE => leads to file download, not display" },
+        "Pages only": { "0": "@:SKIP Only in Pages view => if just link then OK also in repo view" }
+      }
     },
-    "use MIT": { "0": "@:DONE MIT => #choosealicense-mit" },
-    "plaintext": { "0": "! Plaintext, not Markdown" }
+    "#32e99f99 ISSUES.json": { "0": "@:DONE ISSUES.json" },
+    "#5a674af4 package.json": { "0": "@:DONE package.json" },
+    "#34487b8f LICENSE": { "0": "@:DONE LICENSE file template",
+      "exact test": { "0": "! LICENSE is interpreted by GitHub what requires exact wording except of 'year' / 'author' slots, i.e. otherwise it is not regarded as a license, i.e. only Plaintext format and comments etc. are not possible",
+        "plaintext only": { "0": "I.e. only Plaintext format and comments etc. are not possible" },
+        "makes sense": { "0": "=> Note: Prohibiting slightest changes of legal relevant text makes sense" }
+      },
+      "use MIT": { "0": "@:DONE MIT => #choosealicense-mit" },
+      "plaintext": { "0": "! Plaintext, not Markdown" }
+    },
+    "#ef965e05 .gitignore": { "0": "@:DONE .gitignore file template",
+      "1": { "0": "Cf. #github-gitignore-templates" },
+      "#2e3fd52e Git worktrees": { "0": "@:DONE worktrees => '/00_wt_*'" }
+    }
   },
-  "#ef965e05 .gitignore": { "0": "@:DONE .gitignore file template",
-    "1": { "0": "Cf. #github-gitignore-templates" },
-    "#2e3fd52e Git worktrees": { "0": "@:DONE worktrees => '/00_wt_*'" }
-  },
-  "#fd0a3bbe proper template": { "0": "@:DONE Make release repo to proper template on github.com/hh-lohmann",
-    "create repo": { "0": "@:DONE Create empty github.com/hh-lohmann" },
-    "set template": { "0": "@:DONE Define as template via `gh repo edit --template`" }
-  },
-  "#bb3ba15d GitHub description": { "0": "@:DONE Set repo description on GitHub",
-      "nb": { "0": "Will of course not be inherited by repos built with template" }
-  },
-  "#d72ef1c7 author link": { "0": "@:DONE Fix README: author mail string back to Markdown link instead of HTML link: GitHub repo view cuts off '?subject' for HTML links, but leave it OK for Markdown links" },
-  "#8cc6088b": { "0": "@:DONE 'Exit status /  Return values' => 'Return values'",
-    "superfluous": { "0": "No need to differentiate in modern programming" },
-    "confusing": { "0": "'Exit status' may sound confusing today" }
-  },
-  "#b7c742b8": { "0": "@:DONE Remove section 'Errors'",
-    "superfluous": { "0": "Errors to be presented to users => 'Return values', other ways for those to be presented to devs" }
-  },
-  "#8a01f3da order": { "0": "@:DONE  README: section order: 'Details' after 'Installation'" },
-  "#a4dc8332 naming": { "0": "@:DONE  README: section names more modern with JSDoc terms: 'Options' => 'Parameters', 'Return values' => 'Returns'"},
-  "#9dbef4ac demo": { "0": "@:TODO Outsource explanation for demo release vs. dev switch" },
-  "#933de245 default branch main": { "0": "@:DONE Change effective = release branch name to less semantic and usual 'main'",
-  "inherited name": { "0": "! Actual repos created with template will get this branch name" },
-  "worktree -main": { "0": "@:DONE Reflect by worktree subdir '00_wt_release-main' (i.e. suffix '-main')" }
+  "github": { "0": "@:DONE GitHub settings",
+    "#fd0a3bbe proper template": { "0": "@:DONE Make release repo to proper template on github.com/hh-lohmann",
+      "create repo": { "0": "@:DONE Create empty github.com/hh-lohmann" },
+      "set template": { "0": "@:DONE Define as template via `gh repo edit --template`" }
+    },
+    "#bb3ba15d GitHub description": { "0": "@:DONE Set repo description on GitHub",
+        "nb": { "0": "Will of course not be inherited by repos built with template" }
+    },
+    "#933de245 default branch main": { "0": "@:DONE Change effective = release branch name to less semantic and usual 'main'",
+      "inherited name": { "0": "! Actual repos created with template will get this branch name" },
+      "worktree -main": { "0": "@:DONE Reflect by worktree subdir '00_wt_release-main' (i.e. suffix '-main')" }
+    }
   },
   "#d72507e8 improve": { "0": "@:DONE Improvements from usage experience" },
+  "#a420c14f pages jekyll": { "0": "@:DONE Minimal Jekyll environment for GitHub Pages => #gh-pages-minimal-layout via _config.yml",
+    "reason": { "0": "Still the least complicated way for controlling HTML in Pages that is handled specially in repo view" }
+  },
+  "#35d9b56d": { "0": "@:TODO Keep usable for npm",
+    "npm compatibility": { "0": "@:TODO Check: what could be incompatibile with npm?" }
+  },
+  "#91cba3a4 pages language": { "0": "@:TODO Option: site language if not 'en'",
+    "for Pages": { "0": "@:TODO In '_config.yml' to be used by Pages / Jekyll" }
+  },
   "References": { "0": "",
     "#choosealicense-mit": { "0": "Choose a License: MIT License",
       "url": "https://choosealicense.com/licenses/mit/"
@@ -59,36 +92,5 @@
     "#github-gitignore-templates": { "0": "GitHub: A collection of .gitignore templates",
       "url": "https://github.com/github/gitignore"
     }
-  },
-  "#55f7c1eb naming": { "0": "@:DONE  README: section name 'See also' => 'References'",
-    "reason": { "0": "'References' more neutral / general" }
-  },
-  "#900ce936 yarn": { "0": "@:DONE Info on installing with Yarn: details may depend on Yarn version",
-    "downgrade": { "0": "@:DONE Downgrade Yarn in list to mark as special case" }
-  },
-  "#a5e685f3 cli vs. lib": { "0": "@:DONE Distinguish: project is CLI vs. library" },
-  "#94834024 section caution": { "0": "@:DONE  README: section 'Caution' if risky things are possible or implied" },
-  "#a420c14f pages jekyll": { "0": "@:DONE Minimal Jekyll environment for GitHub Pages => #gh-pages-minimal-layout",
-    "reason": { "0": "Still the least complicated way for controlling HTML in Pages that is handled specially in repo view" },
-    "minimal": { "0": "@:DONE Maximum minimal: getting rid of added repo name header and uniform structure allowing for +#537a7f74 single centralized rendering script" }
-  },
-  "#537a7f74 rendering script": { "0": "@:TODO Centralized rendering script for endspacer, TOC, link to repo view and whatever to apply quickly",
-    "dom over layout": { "0": "Manipulating DOM of loaded page is easier than fiddling with Jekyll / Liquid layouts",
-      "1": { "0": "Of course Jekyll / Liquid layouts would be the better place for elaborated single instances" }
-    },
-    "implies": { "0": "Works best with minimal +#a420c14f base layout" },
-    "hook": { "0": "@:TODO Hook should be set in #gh-pages-minimal-layout, not here" }
-  },
-  "#35d9b56d": { "0": "@:TODO Keep usable for npm",
-    "npm compatibility": { "0": "@:TODO Check: what could be incompatibile with npm?" }
-  },
-  "#70928530": { "0": "@:TODO README: section 'LICENSE'",
-    "reason": { "0": "Only GitHub repo view displays license automated" },
-    "link": { "0": "@:FAIL Link to file LICENSE => leads to file download, not display" },
-    "Pages only": { "0": "@:SKIP Only in Pages view => if just link then OK also in repo view" }
-  },
-  "#73cd5fae pages switch": { "0": "@:DONE Direct link to GitHub Pages version for better UI" },
-  "#91cba3a4 pages language": { "0": "@:TODO Option: site language if not 'en'",
-    "for Pages": { "0": "@:TODO In '_config.yml' to be used by Pages / Jekyll" }
   }
 }
