@@ -82,6 +82,15 @@ Usage of this file as README.md for actual repo:
 
 *[...author... &lt;...email...&gt;](mailto:...email...?subject=...project-name...)*
 
+<!--????
+  Switch to Pages version for better UI
+  - Styles are respected in Pages view, but ignored in repo, so this is only visible in repo view 
+  - Delete if irrelevant
+-->
+<p align="center" aria-description="Hint on GitHub repo view to switch to GitHub Pages view" style="display:none;">
+  <b><i>This page may be displayed less optimal in repo view - you may switch to <a href="https://...repo-owner....github.io/...project-name.../">the GitHub Pages view</a> instead</i></b>
+</p>
+
 
 ## Caution
 

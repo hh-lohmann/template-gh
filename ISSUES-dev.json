@@ -83,6 +83,7 @@
     "link": { "0": "@:FAIL Link to file LICENSE => leads to file download, not display" },
     "Pages only": { "0": "@:SKIP Only in Pages view => if just link then OK also in repo view" }
   },
+  "#73cd5fae pages switch": { "0": "@:DONE Direct link to GitHub Pages version for better UI" },
   "#91cba3a4 pages language": { "0": "@:TODO Option: site language if not 'en'",
     "for Pages": { "0": "@:TODO In '_config.yml' to be used by Pages / Jekyll" }
   }
