@@ -68,6 +68,8 @@ Usage of this file as README.md for actual repo:
 
   - Delete unused sections ("## XY")
 
+  - Replace "[...scope/path...]" placeholders with potential npm "@" scope (e.g. "@your-name/") or GitHub repo owner path (e.g. "your-name/") or delete them
+
   - Replace placeholders surrounded by "..." with content
 
   - Replace lines starting with "..." by content or delete them
@@ -159,24 +161,24 @@ Pick for your preferred package manager:
 
 <!--???? add " -g" for cli -->
 ```shell
-  npm i ...repo-owner.../...project-name...
+  npm i [...scope/path...]...project-name...
 ```
 
 <!--???? add " -g" for cli -->
 ```shell
-  pnpm i ...repo-owner.../...project-name...
+  pnpm i [...scope/path...]...project-name...
 ```
 
 <!--???? add " -g" for cli -->
 ```shell
-  bun i ...repo-owner.../...project-name...
+  bun i [...scope/path...]...project-name...
 ```
 
 ```shell
   # For Yarn you should double check docs for your and / or
   # current Yarn version, newer versions do not treat `i package_name`
   # as an alias for `add ...` and exclude global installations
-  yarn add ...repo-owner.../...project-name...
+  yarn add [...scope/path...]...project-name...
 ```
 
 
