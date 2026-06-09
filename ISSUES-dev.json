@@ -79,8 +79,8 @@
   "#a420c14f pages jekyll": { "0": "@:DONE Minimal Jekyll environment for GitHub Pages => #gh-pages-minimal-layout via _config.yml",
     "reason": { "0": "Still the least complicated way for controlling HTML in Pages that is handled specially in repo view" }
   },
-  "#35d9b56d": { "0": "@:TODO Keep usable for npm",
-    "npm compatibility": { "0": "@:TODO Check: what could be incompatibile with npm?" }
+  "#35d9b56d as npm readme": { "0": "@:TODO Check for incompatibilities as npm README",
+    "see": { "0": "#npm-contributing-packages" }
   },
   "#91cba3a4 pages language": { "0": "@:TODO Option: site language if not 'en'",
     "for Pages": { "0": "@:TODO In '_config.yml' to be used by Pages / Jekyll" }
@@ -91,6 +91,9 @@
     },
     "#github-gitignore-templates": { "0": "GitHub: A collection of .gitignore templates",
       "url": "https://github.com/github/gitignore"
+    },
+    "#npm-contributing-packages": { "0": "npm Docs: Contributing packages to the registry",
+      "url": "https://docs.npmjs.com/packages-and-modules/contributing-packages-to-the-registry"
     }
   }
 }
