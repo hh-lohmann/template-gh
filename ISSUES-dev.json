@@ -79,7 +79,8 @@
   "#a420c14f pages jekyll": { "0": "@:DONE Minimal Jekyll environment for GitHub Pages => #gh-pages-minimal-layout via _config.yml",
     "reason": { "0": "Still the least complicated way for controlling HTML in Pages that is handled specially in repo view" }
   },
-  "#49f907af" : { "0": "@:TODO Section 'Demo': browser (HTML) vs. CLI (Node / Bun)",
+  "#3f147e3a install i vs add": { "0": "@:DONE Make installation hint on 'i xy' vs. 'add' less obtrusive => move to yarn where it applies" }, 
+  "#49f907af": { "0": "@:TODO Section 'Demo': browser (HTML) vs. CLI (Node / Bun)",
     "if applicable": { "0": "To delete what not applies" }
   },
   "#35d9b56d as npm readme": { "0": "@:TODO Check for incompatibilities as npm README",
