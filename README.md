@@ -86,7 +86,7 @@ Usage of this file as README.md for actual repo:
 
 <!--????
   Switch to Pages version for better UI
-  - Styles are respected in Pages view, but ignored in repo, so this is only visible in repo view 
+  - Styles are respected in Pages view, but ignored in repo, so this is only visible in repo view
   - Delete if irrelevant
 -->
 <p align="center" aria-description="Hint on GitHub repo view to switch to GitHub Pages view" style="display:none;">
@@ -140,7 +140,7 @@ Usage of this file as README.md for actual repo:
     * NB: GitHub Pages allows to maintain a single instance of the HTML demo file in the repo
   * In dev a GitHub Pages view would require a Pages build for any change to check instead of live reloading, so JavaScript is utilized here to detect a dev environment and reroute the link to the local repo instance
     * NB: JavaScript is stripped off in GitHub repo view
-    * "dev environment" is defined by using "localhost" or a numerical ID as hostname 
+    * "dev environment" is defined by using "localhost" or a numerical ID as hostname
       * NB RegEx: `.replace( /\d/g, '' ).replaceAll( '.', '' )` instead of `location.hostname.replace( /[\d\.]/g, '' )` to avoid `[]` which may mislead Markdown parsers to read it as link syntax
   * Unfortunately GitHub repo view displays "<script>" tags and their contents as literal content (for security), so the JavaScript here has to be pressed into an "onclick"
 -->
