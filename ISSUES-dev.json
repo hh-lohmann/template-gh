@@ -81,6 +81,9 @@
   },
   "#3f147e3a install i vs add": { "0": "@:DONE Make installation hint on 'i xy' vs. 'add' less obtrusive => move to yarn where it applies" },
   "#ce1266e6 installation scope path": { "0": "@:DONE Installaton: optional '[...scope/path...]' instead of predefined '...repo-owner.../'" },
+  "#fa66ac6d install dev": { "0": "@:DONE README: Example: install as dev dependency",
+    "informative": { "0": "Usually just informative, but helpful for singling out production only" }
+  },
   "#49f907af": { "0": "@:TODO Section 'Demo': browser (HTML) vs. CLI (Node / Bun)",
     "if applicable": { "0": "To delete what not applies" }
   },

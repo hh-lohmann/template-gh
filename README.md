@@ -157,23 +157,30 @@ See <a aria-description="Release vs. Dev switch = GitHub Pages vs. local file" h
 <!--???? cli, else delete -->
 CLIs should be installed systemwide ("global"). Strip off the `-g` parameter to explicitly restrict to a project bounded usage.
 
+<!--???? dev dependencies, else delete -->
+Dev dependencies like this should be installed explicitly as such to make it easier for humans and tooling to separate it from production critical / less exchangeable things, so do not dismiss the "-D" switch ("-d" for Bun) just by regarding it as old-school.
+
 Pick for your preferred package manager:
 
 <!--???? add " -g" for cli -->
+<!--???? add " -D" for dev dependency -->
 ```shell
   npm i [...scope/path...]...project-name...
 ```
 
 <!--???? add " -g" for cli -->
+<!--???? add " -D" for dev dependency -->
 ```shell
   pnpm i [...scope/path...]...project-name...
 ```
 
 <!--???? add " -g" for cli -->
+<!--???? add " -d" for dev dependency -->
 ```shell
   bun i [...scope/path...]...project-name...
 ```
 
+<!--???? add " -D" for dev dependency -->
 ```shell
   # For Yarn you should double check docs for your and / or
   # current Yarn version, newer versions do not treat `i package_name`
