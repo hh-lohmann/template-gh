@@ -84,6 +84,9 @@
   "#fa66ac6d install dev": { "0": "@:DONE README: Example: install as dev dependency",
     "informative": { "0": "Usually just informative, but helpful for singling out production only" }
   },
+  "#abffcc2d correct url links": { "0": "@:DONE References: URLs in '<>'",
+    "reason": { "0": "*That's* the documented Markdown way for 'Automatic links' = 'link only' links, everything else is implementation specific" }
+  },
   "#aff59ced separate how-to": { "0": "@:RUNS Move How-to from big comment at start of README.md to separate HOW-TO-TEMPLATE.md",
     "reason": { "0": "Due to growing length and complexity" },
     "benefit": { "0": "More distinguished display if not in comment" },
