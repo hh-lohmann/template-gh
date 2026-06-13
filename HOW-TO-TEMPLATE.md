@@ -7,20 +7,24 @@ This file is meant as a checklist for doing so. You may delete every fulfilled s
 
 ## Preface
 
-  * The following will create a new repo on GitHub and locally
+  * This template aims at repos for [npm packages](#npm-docs-about-packages) - to use it for other pursposes delete unnecessary stuff as part of [adjusting the repo](#adjust-new-repo)
 
 
+## Create new repo on GitHub
 
-
-## Create new repo on GitHub and locally
-
-> U
-
+Choose an option:
 
   * On GitHub ith GitHub Web GUI (prefer )
 
 
+## Adjust new repo
 
+...
+
+
+-------
+
+...
 
 
 The template consists of the files
@@ -105,3 +109,5 @@ Usage of this file as README.md for actual repo:
 ##### GitHub Docs: Creating a template repository
   * <https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-template-repository>
 
+##### npm Docs: About packages
+  * <https://docs.npmjs.com/about-packages-and-modules#about-packages>
