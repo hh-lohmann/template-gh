@@ -84,6 +84,8 @@
   "#fa66ac6d install dev": { "0": "@:DONE README: Example: install as dev dependency",
     "informative": { "0": "Usually just informative, but helpful for singling out production only" }
   },
+  "#aff59ced": { "0": "@:TODO Move How-to from big comment at start of README.md to separate HOW-TO-TEMPLATE.md" },
+  "#e485ac24": { "0": "@:TODO Integrate improvements from #repeat-function-call-timer" },
   "#49f907af": { "0": "@:TODO Section 'Demo': browser (HTML) vs. CLI (Node / Bun)",
     "if applicable": { "0": "To delete what not applies" }
   },
