@@ -84,7 +84,12 @@
   "#fa66ac6d install dev": { "0": "@:DONE README: Example: install as dev dependency",
     "informative": { "0": "Usually just informative, but helpful for singling out production only" }
   },
-  "#aff59ced": { "0": "@:TODO Move How-to from big comment at start of README.md to separate HOW-TO-TEMPLATE.md" },
+  "#aff59ced separate how-to": { "0": "@:RUNS Move How-to from big comment at start of README.md to separate HOW-TO-TEMPLATE.md",
+    "reason": { "0": "Due to growing length and complexity" },
+    "benefit": { "0": "More distinguished display if not in comment" },
+    "no local": { "0": "@:TODO gh should be used for remote + local in one step, but template is agnostic" },
+    "basically npm": { "0": "@:TODO Assuming an npm package as goal => delete what is not needed" }
+  },
   "#e485ac24": { "0": "@:TODO Integrate improvements from #repeat-function-call-timer" },
   "#49f907af": { "0": "@:TODO Section 'Demo': browser (HTML) vs. CLI (Node / Bun)",
     "if applicable": { "0": "To delete what not applies" }
