@@ -3,7 +3,11 @@
   "o": "template-gh",
   "concepts": { "0": "@:RUNS Concepts",
     "#75ab9293 rename to template-gh": { "0": "@:DONE Rename from 'template-js-npm-gh' to 'template-gh",
-    "generalization": { "0": "Slight concept change: maximum general template to be refined to 'JS', 'npm' etc. by #create-project-gh" }
+      "generalization": { "0": "@:RUNS Slight concept change: maximum general template to be refined to 'JS', 'npm' etc. by #create-project-gh",
+        "strategy": { "0": "@:RUNS Strategy: Build full npm first, then put over parts to #create-project-gh",
+          "reason": { "0": "Easier to implement this way round" }
+          }
+      }
     },
     "#537a7f74 rendering script": { "0": "@:MOVE Separated rendering script/s => #gh-pages-minimal-layout (cf. #a420c14f)",
       "purpose": { "0": "Endspacer, TOC, link to repo view and whatever to apply quickly" },
