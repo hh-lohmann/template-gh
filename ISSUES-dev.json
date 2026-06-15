@@ -89,6 +89,9 @@
   },
   "#c258b801 pages switch": { "0": "@:DONE Update README GitHub Pages switch",
     "see": { "0": "#github-readme-pages-switch => https://hh-lohmann.github.io/github-readme-pages-switch/" }},
+  "#dbadbaec demos switch": { "0": "@:DONE Update README GitHub demos switch",
+    "see": { "0": "#github-readme-demos-switch => https://hh-lohmann.github.io/github-readme-demos-switch/" }
+  },
   "#aff59ced separate how-to": { "0": "@:RUNS Move How-to from big comment at start of README.md to separate HOW-TO-TEMPLATE.md",
     "reason": { "0": "Due to growing length and complexity" },
     "benefit": { "0": "More distinguished display if not in comment" },

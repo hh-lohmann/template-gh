@@ -29,6 +29,9 @@ Choose an option:
 
 The template consists of the files
 
+  - demos
+    - ...
+
   - LICENSE
     - Should not be deleted - exposing no license may hinder usage
 
@@ -43,6 +46,9 @@ The template consists of the files
   - README.md (this file)
 
 Usage of full template:
+
+  - demos
+    - ...project-title... like in README
 
   - LICENSE:
     - Replace "...year..." appropriately
