@@ -87,6 +87,8 @@
   "#abffcc2d correct url links": { "0": "@:DONE References: URLs in '<>'",
     "reason": { "0": "*That's* the documented Markdown way for 'Automatic links' = 'link only' links, everything else is implementation specific" }
   },
+  "#c258b801 pages switch": { "0": "@:DONE Update README GitHub Pages switch",
+    "see": { "0": "#github-readme-pages-switch => https://hh-lohmann.github.io/github-readme-pages-switch/" }},
   "#aff59ced separate how-to": { "0": "@:RUNS Move How-to from big comment at start of README.md to separate HOW-TO-TEMPLATE.md",
     "reason": { "0": "Due to growing length and complexity" },
     "benefit": { "0": "More distinguished display if not in comment" },

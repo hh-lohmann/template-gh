@@ -14,13 +14,11 @@ See HOW-TO-TEMPLATE.md in this repo
 
 *[...author... &lt;...email...&gt;](mailto:...email...?subject=...project-name...)*
 
-<!--????
-  Switch to Pages version for better UI
-  - Styles are respected in Pages view, but ignored in repo, so this is only visible in repo view
-  - Delete if irrelevant
--->
-<p align="center" aria-description="Hint on GitHub repo view to switch to GitHub Pages view" style="display:none;">
-  <b><i>This page may be displayed less optimal in repo view - you may switch to <a href="https://...repo-owner....github.io/...project-name.../">the GitHub Pages view</a> instead</i></b>
+<!-- see https://hh-lohmann.github.io/github-readme-pages-switch -->
+<p align="center" id="github_readme_pages_switch" style="display:none;">
+  <b><i>This page may be displayed more optimal in its
+  <a href="https://...repo-owner....github.io/...project-name...">GitHub Pages view</a>
+  </i></b>
 </p>
 
 
