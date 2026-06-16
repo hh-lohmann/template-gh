@@ -120,6 +120,11 @@ Pick for your preferred package manager:
 ... for deeper understanding what the exposed function(s) / executable(s) and / or short explanation does / do
 
 
+## Tests
+
+  * Code tests to be run with Node.js / Bun available in [Source Code](#source-code)
+
+
 ## Source Code
 
   * GitHub: <https://github.com/...repo-owner.../...project-name...>

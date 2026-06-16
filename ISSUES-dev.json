@@ -131,11 +131,11 @@
       "how-to": { "0": "@:DONE Add to HOW-TO-TEMPLATE" }
     }
   },
-  "#bb3f8f21 section tests": { "0": "@:TODO Add section 'Tests' = Link to 'Source Code'",
+  "#bb3f8f21 section tests": { "0": "@:DONE Add section 'Tests' = Link to 'Source Code'",
     "reason": { "0": "Better always explicit",
       "soft redundancy": { "0": "Probable redundancy would have low impact" },
-      "readme": { "0": "@:TODO Add to README" },
-      "how-to": { "0": "@:TODO Add to HOW-TO-TEMPLATE" }
+      "readme": { "0": "@:DONE Add to README" },
+      "how-to": { "0": "@:OBSL Add to HOW-TO-TEMPLATE => nothing to do" }
     }
   }
 }
