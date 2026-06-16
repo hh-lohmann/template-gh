@@ -2,19 +2,22 @@
 
 This repo is a [template repository](#github-docs-creating-a-template-repository) to intialize new GitHub repos.
 
+The repo design targets at creating [npm packages](#npm-docs-about-packages) - to use it for other pursposes delete unnecessary stuff (see below).
+
 This file is meant as a checklist for doing so. You may delete every fulfilled step and after completion delete this file totally. In case you could restore it every time from this template repo on GitHub.
 
 
-## Preface
+## Create new repo
 
-  * This template aims at repos for [npm packages](#npm-docs-about-packages) - to use it for other pursposes delete unnecessary stuff as part of [adjusting the repo](#adjust-new-repo)
+Choose one of the following:
 
+  * In GitHub Web GUI: Via buttons "New" in repo list or "+" in the upper right corner or directly with URL <https://github.com/new> and choosing "Start with a template"
+    * Creates repo on GitHub that can be cloned locally later
 
-## Create new repo on GitHub
+  * With GitHub CLI gh
 
-Choose an option:
-
-  * On GitHub ith GitHub Web GUI (prefer )
+  * With Git: Clone this repo locally and delete .git ... #git-clone-to-new-repo ...
+    * To be pushed (after [adjusting](#adjust-new-repo)) to an empty GitHub repo you created on your own
 
 
 ## Adjust new repo
