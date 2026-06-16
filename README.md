@@ -120,6 +120,11 @@ Pick for your preferred package manager:
 ... for deeper understanding what the exposed function(s) / executable(s) and / or short explanation does / do
 
 
+## Source Code
+
+  * GitHub: <https://github.com/...repo-owner.../...project-name...>
+
+
 ## References
 
 <!--???? Sources to refer to in text by GFM Markdown internal links (cf. https://github.github.com/gfm/) -->

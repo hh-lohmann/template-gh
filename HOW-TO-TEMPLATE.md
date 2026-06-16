@@ -97,6 +97,10 @@ Usage of this file as README.md for actual repo:
 
   - Delete unused sections ("## XY")
 
+  - Replace "...repo-owner..." according to package.json
+
+  - Replace "...project-name..." according to package.json and ISSUES.json
+
   - Replace `[...scope/path...]` placeholders with potential npm "@" scope (e.g. "@your-name/") or GitHub repo owner path (e.g. "your-name/") or delete them
 
   - Replace placeholders surrounded by "..." with content

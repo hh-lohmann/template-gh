@@ -124,11 +124,11 @@
       "url": "https://docs.npmjs.com/packages-and-modules/contributing-packages-to-the-registry"
     }
   },
-  "#b395f2f1 section source code": { "0": "@:TODO Add section 'Source Code' = Link to repo",
+  "#b395f2f1 section source code": { "0": "@:DONE Add section 'Source Code' = Link to repo",
     "reason": { "0": "Provided by npmjs and npmx via package.json and evident in repo view, but not on GitHub Pages and probable clones and better always explicit",
       "soft redundancy": { "0": "Probable redundancy would have low impact" },
-      "readme": { "0": "@:TODO Add to README" },
-      "how-to": { "0": "@:TODO Add to HOW-TO-TEMPLATE" }
+      "readme": { "0": "@:DONE Add to README" },
+      "how-to": { "0": "@:DONE Add to HOW-TO-TEMPLATE" }
     }
   },
   "#bb3f8f21 section tests": { "0": "@:TODO Add section 'Tests' = Link to 'Source Code'",
