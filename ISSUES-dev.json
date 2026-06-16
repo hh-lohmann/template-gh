@@ -14,8 +14,8 @@
       "not here": { "0": "Not possible in README.md: HTML script tags in Markdown are rendered as literal text in GitHub repo view (presumably for security)" }
     }
   },
-  "files": { "0": "@:DONE Template files",
-    "#ebc379c9 README": { "0": "@:DONE README.md template",
+  "files": { "0": "@:RUNS Template files",
+    "#ebc379c9 README": { "0": "@:RUNS README.md template",
       "script-ready": { "0": "Maximum simple = predictable structure for straightforward consumption by #create-project-gh" },
       "structure like man page": { "0": "Cf. man-pages(7)" },
       "'intent' by create": { "0": "'###### INTENT' header not in template, but by #create-project-gh" },
@@ -35,7 +35,7 @@
       },
       "#8a01f3da order": { "0": "@:DONE  README: section order: 'Details' after 'Installation'" },
       "#a4dc8332 naming": { "0": "@:DONE  README: section names more modern with JSDoc terms: 'Options' => 'Parameters', 'Return values' => 'Returns'"},
-      "#9dbef4ac demo": { "0": "@:TODO Outsource explanation for demo release vs. dev switch" },
+      "#9dbef4ac demo": { "0": "@:DONE Outsource explanation for demo release vs. dev switch" },
       "#55f7c1eb naming": { "0": "@:DONE  README: section name 'See also' => 'References'",
         "reason": { "0": "'References' more neutral / general" }
       },
