@@ -32,6 +32,10 @@ Choose one of the following:
 
 The template consists of the files
 
+  - _config.yml
+    - Settings for rendering on GitHub Pages
+    - Do not touch if you do not know exactly what you are doing
+
   - demos
     - ...
 
