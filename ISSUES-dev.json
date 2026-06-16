@@ -100,6 +100,7 @@
   "#dbadbaec demos switch": { "0": "@:DONE Update README GitHub demos switch",
     "see": { "0": "#github-readme-demos-switch => https://hh-lohmann.github.io/github-readme-demos-switch/" }
   },
+  "#ad7cfda0 no readme-dev": { "0": "@:DONE Delete README-DEV.md => replaced by HOW-TO-TEMPLATE.md" },
   "#aff59ced separate how-to": { "0": "@:RUNS Move How-to from big comment at start of README.md to separate HOW-TO-TEMPLATE.md",
     "reason": { "0": "Due to growing length and complexity" },
     "benefit": { "0": "More distinguished display if not in comment" },
