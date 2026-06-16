@@ -48,6 +48,11 @@ See HOW-TO-TEMPLATE.md in this repo
 
 ... parameters of exposed function(s) / executable(s)
 
+### ...parameter...
+...parameter-short-description...
+  * ...parameter-detail...
+
+
 
 ## Returns
 
