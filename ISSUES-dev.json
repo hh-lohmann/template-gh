@@ -45,9 +45,13 @@
       "#a5e685f3 cli vs. lib": { "0": "@:DONE Distinguish: project is CLI vs. library" },
       "#94834024 section caution": { "0": "@:DONE  README: section 'Caution' if risky things are possible or implied" },
       "#73cd5fae pages switch": { "0": "@:DONE Direct link to GitHub Pages version for better UI" },
-      "#70928530": { "0": "@:TODO README: section 'LICENSE'",
+      "#70928530 readme license": { "0": "@:DONE README: section 'LICENSE'",
         "reason": { "0": "Only GitHub repo view displays license automated" },
-        "link": { "0": "@:FAIL Link to file LICENSE => leads to file download, not display" },
+        "link local": { "0": "@:FAIL Link to file LICENSE => leads to file download, not display" },
+        "link gh pages": { "0": "@:FAIL Render LICENSE on GitHub Pages",
+          "no ootb": { "0": "@:FAIL => does not work OOTB / would require specific Jekyll _latout" }
+        },
+        "link literal hydrate": { "0": "@:DONE Literal reference to be hydrated by #create-project-gh with a function displaying the license"},
         "Pages only": { "0": "@:SKIP Only in Pages view => if just link then OK also in repo view" }
       }
     },

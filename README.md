@@ -130,6 +130,11 @@ Pick for your preferred package manager:
   * GitHub: <https://github.com/...repo-owner.../...project-name...>
 
 
+## License
+
+  * See LICENSE file included here and in [Source Code](#source-code)
+
+
 ## References
 
 <!--???? Sources to refer to in text by GFM Markdown internal links (cf. https://github.github.com/gfm/) -->
