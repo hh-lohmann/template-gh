@@ -108,6 +108,11 @@
     "no local": { "0": "@:TODO gh should be used for remote + local in one step, but template is agnostic" },
     "basically npm": { "0": "@:TODO Assuming an npm package as goal => delete what is not needed" }
   },
+  "#65acff4d": { "0": "@:TODO LICENSE file with '.txt'",
+    "reason": { "0": "Make it displayed directly by browsers" },
+    "ok with github": { "0": "Explicitly mentioned as option in #github-license-file" }
+  },
+  "#6c7a96aa": { "0": "@:TODO Provide choices for LICENSE file: MIT, CC-BY 4.0" },
   "#e485ac24": { "0": "@:TODO Integrate improvements from #repeat-function-call-timer" },
   "#49f907af": { "0": "@:TODO Section 'Demo': browser (HTML) vs. CLI (Node / Bun)",
     "if applicable": { "0": "To delete what not applies" }
@@ -118,17 +123,6 @@
   },
   "#91cba3a4 pages language": { "0": "@:TODO Option: site language if not 'en'",
     "for Pages": { "0": "@:TODO In '_config.yml' to be used by Pages / Jekyll" }
-  },
-  "References": { "0": "",
-    "#choosealicense-mit": { "0": "Choose a License: MIT License",
-      "url": "https://choosealicense.com/licenses/mit/"
-    },
-    "#github-gitignore-templates": { "0": "GitHub: A collection of .gitignore templates",
-      "url": "https://github.com/github/gitignore"
-    },
-    "#npm-contributing-packages": { "0": "npm Docs: Contributing packages to the registry",
-      "url": "https://docs.npmjs.com/packages-and-modules/contributing-packages-to-the-registry"
-    }
   },
   "#b395f2f1 section source code": { "0": "@:DONE Add section 'Source Code' = Link to repo",
     "reason": { "0": "Provided by npmjs and npmx via package.json and evident in repo view, but not on GitHub Pages and probable clones and better always explicit",
@@ -142,6 +136,20 @@
       "soft redundancy": { "0": "Probable redundancy would have low impact" },
       "readme": { "0": "@:DONE Add to README" },
       "how-to": { "0": "@:OBSL Add to HOW-TO-TEMPLATE => nothing to do" }
+    }
+  },
+  "References": { "0": "",
+    "#choosealicense-mit": { "0": "Choose a License: MIT License",
+      "url": "https://choosealicense.com/licenses/mit/"
+    },
+    "#github-gitignore-templates": { "0": "GitHub: A collection of .gitignore templates",
+      "url": "https://github.com/github/gitignore"
+    },
+    "#github-license-file": { "0": "",
+      "url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository#determining-the-location-of-your-license"
+    },
+    "#npm-contributing-packages": { "0": "npm Docs: Contributing packages to the registry",
+      "url": "https://docs.npmjs.com/packages-and-modules/contributing-packages-to-the-registry"
     }
   }
 }
