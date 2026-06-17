@@ -113,7 +113,7 @@
     "ok with github": { "0": "Explicitly mentioned as option in #github-license-file" },
     "ok with vscode": { "0": "VS Code identifies a 'LICENSE.txt' as file type license" }
   },
-  "#6c7a96aa": { "0": "@:TODO Provide choices for LICENSE file: MIT, CC-BY 4.0" },
+  "#6c7a96aa license choice": { "0": "@:DONE Choice of LICENSE file: MIT, CC-BY 4.0" },
   "#e485ac24": { "0": "@:TODO Integrate improvements from #repeat-function-call-timer" },
   "#49f907af": { "0": "@:TODO Section 'Demo': browser (HTML) vs. CLI (Node / Bun)",
     "if applicable": { "0": "To delete what not applies" }

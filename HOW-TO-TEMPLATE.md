@@ -39,8 +39,13 @@ The template consists of the files
   - demos
     - ...
 
-  - LICENSE.txt
-    - Should not be deleted - exposing no license may hinder usage
+  - LICENSE.txt---MIT
+    - for software
+    - see below
+
+  - LICENSE.txt----Creative Commons CC-BY 4.0
+    - for articles, blog posts, etc.
+    - see below
 
   - .gitignore
 
@@ -58,6 +63,11 @@ Usage of full template:
     - ...project-title... like in README
 
   - LICENSE.txt:
+    - Note: exposing no license may hinder usage
+    - Choose appropriate LICENSE.txt---XY
+      - Delete other LICENSE.txt--- files
+      - Replace "...license-short-name..." placeholder in README.md with XY
+      - Rename LICENSE.txt---XY to LICENSE.txt 
     - Replace "...year..." appropriately
     - Replace "...author..." appropriately
       - "...author..." should match with "author.name" in package.json and "...author..." in README.md (see below)
