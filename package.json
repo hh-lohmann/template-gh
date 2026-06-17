@@ -13,7 +13,7 @@
     "url": "git+https://github.com/...repo-owner.../...project-name....git"
   },
   "bugs": "https://github.com/...repo-owner.../...project-name.../issues",
-  "homepage": "https://...repo-owner....github.io//...project-name...",
+  "homepage": "https://...repo-owner....github.io/...project-name...",
   "type": "module",
   "exports": {
     "types": "./types.d.ts",
