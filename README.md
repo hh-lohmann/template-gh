@@ -138,7 +138,7 @@ Pick for your preferred package manager:
 ## License
 
   * ...license-short-name...
-    * See LICENSE file included here and in [Source Code](#source-code)
+    * See [LICENSE.txt](LICENSE.txt)
 
 
 ## References

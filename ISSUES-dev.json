@@ -51,7 +51,7 @@
         "link gh pages": { "0": "@:FAIL Render LICENSE on GitHub Pages",
           "no ootb": { "0": "@:FAIL => does not work OOTB / would require specific Jekyll _latout" }
         },
-        "link literal hydrate": { "0": "@:DONE Literal reference to be hydrated by #create-project-gh with a function displaying the license"},
+        "link literal hydrate": { "0": "@:BACK Literal reference to be hydrated by #create-project-gh with a function displaying the license => +#65acff4d license.txt instead" },
         "Pages only": { "0": "@:SKIP Only in Pages view => if just link then OK also in repo view" }
       }
     },
@@ -108,9 +108,10 @@
     "no local": { "0": "@:TODO gh should be used for remote + local in one step, but template is agnostic" },
     "basically npm": { "0": "@:TODO Assuming an npm package as goal => delete what is not needed" }
   },
-  "#65acff4d": { "0": "@:TODO LICENSE file with '.txt'",
+  "#65acff4d license.txt": { "0": "@:DONE LICENSE file with '.txt'",
     "reason": { "0": "Make it displayed directly by browsers" },
-    "ok with github": { "0": "Explicitly mentioned as option in #github-license-file" }
+    "ok with github": { "0": "Explicitly mentioned as option in #github-license-file" },
+    "ok with vscode": { "0": "VS Code identifies a 'LICENSE.txt' as file type license" }
   },
   "#6c7a96aa": { "0": "@:TODO Provide choices for LICENSE file: MIT, CC-BY 4.0" },
   "#e485ac24": { "0": "@:TODO Integrate improvements from #repeat-function-call-timer" },

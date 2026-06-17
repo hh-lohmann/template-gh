@@ -39,7 +39,7 @@ The template consists of the files
   - demos
     - ...
 
-  - LICENSE
+  - LICENSE.txt
     - Should not be deleted - exposing no license may hinder usage
 
   - .gitignore
@@ -57,7 +57,7 @@ Usage of full template:
   - demos
     - ...project-title... like in README
 
-  - LICENSE:
+  - LICENSE.txt:
     - Replace "...year..." appropriately
     - Replace "...author..." appropriately
       - "...author..." should match with "author.name" in package.json and "...author..." in README.md (see below)
@@ -79,9 +79,8 @@ Usage of full template:
     - Replace "..." placeholders with content or delete the respective entry
       - Replace "...project-name..." with the value you have set for the "name" entry
       - Replace "...repo-owner..." with the GitHub user / organisation that hosts the repo
-    - "author.name" should match with "...author..." in LICENSE and "...author..." in README.md (see below)
-    - "author.email" should match with "...email..." in LICENSE and "...email..." in README.md (see below)
-    - "license" has to be adjusted if "MIT" is not appropriate (see LICENSE)
+    - "author.name" should match with "...author..." in LICENSE.txt and "...author..." in README.md (see below)
+    - "author.email" should match with "...email..." in LICENSE.txt and "...email..." in README.md (see below)
     - "homepage" is predefined for the GitHub Pages rendering of the actual project since rich documentation often collides with the (sensible) restrictions in GitHub's repo view, so the Pages rendering is ofter the better entrance
     - Adjust defaults for "type" and "exports" if necessary
     - ! Delete predefined entries only if you know what you are doing
