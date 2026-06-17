@@ -104,6 +104,8 @@ Usage of this file as README.md for actual repo:
 
   - Delete unused sections ("## XY")
 
+  - Replace "...license-short-name..." with the common short name of the chosen license (e.g. "MIT")
+
   - Replace "...repo-owner..." according to package.json
 
   - Replace "...project-name..." according to package.json and ISSUES.json
