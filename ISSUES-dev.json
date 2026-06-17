@@ -102,6 +102,8 @@
   },
   "#ad7cfda0 no readme-dev": { "0": "@:DONE Delete README-DEV.md => replaced by HOW-TO-TEMPLATE.md" },
   "#fd129218 license short": { "0": "@:DONE README: License: license short name ('MIT' etc.) to simplify things" },
+  "#85f5a24b endspacer": { "0": "@:TODO Add #html-endspacer" },
+  "#caeabe61 readme-references": { "0": "@:TODO Add #readme-references => replacing informal approach" },
   "#aff59ced separate how-to": { "0": "@:RUNS Move How-to from big comment at start of README.md to separate HOW-TO-TEMPLATE.md",
     "reason": { "0": "Due to growing length and complexity" },
     "benefit": { "0": "More distinguished display if not in comment" },
