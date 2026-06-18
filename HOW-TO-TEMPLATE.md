@@ -107,25 +107,13 @@ Choose one of the following:
     * Keep the entry `"i": "ISSUES"` meaning "is an ISSUES files"
     * Note that this file is meant for development only, you should delete it from "release" branches
 
-  * README.md (this file)
-    * See below
-
-
-Usage of this file as README.md for actual repo:
-
-      > The suggested structure here follows the well established man page schema, see e.g. https://man7.org/linux/man-pages/man7/man-pages.7.html
-
-      > HTML comments starting with "<!--????" (like this one) are tips / infos and may be deleted (other comments may be literal parts of the template)
-
-  * Delete unused sections ("## XY")
-
-  * Replace `[...scope/path...]` placeholders with potential npm "@" scope (e.g. "@your-name/") or GitHub repo owner path (e.g. "your-name/") or delete them
-
-  * Replace placeholders surrounded by `...` with content
-
-  * Replace lines starting with `...` by content or delete them
-
-  * Add sections, change order etc. according to your needs
+  * README.md
+    > The suggested structure here follows the well established [conventions man pages](#man-pages-conventions-for-writing-linux-man-pages)
+    * Delete unused sections ("## XY")
+    * Replace `[...scope/path...]` placeholders with potential npm "@" scope (e.g. "@your-name/") or GitHub repo owner path (e.g. "your-name/") or delete them
+    * Replace placeholders surrounded by `...` with content
+    * Replace lines starting with `...` by content or delete them
+    * Add sections, change order etc. according to your needs
 
 
 ## References
@@ -139,6 +127,9 @@ Usage of this file as README.md for actual repo:
 
 ### GitHub gh CLI: repo create
   * <https://cli.github.com/manual/gh_repo_create>
+
+### man-pages: Conventions for writing Linux man pages
+  * <https://man7.org/linux/man-pages/man7/man-pages.7.html>
 
 ### npm Docs: About packages
   * <https://docs.npmjs.com/about-packages-and-modules#about-packages>

@@ -116,12 +116,12 @@
     "set version": { "0": "@:TODO Set version according to package.json to file / RegEx pair defined in package.json" },
     "copy files": { "0": "@:TODO Copy files according to package.json" }
   },
-  "#aff59ced separate how-to": { "0": "@:RUNS Move How-to from big comment at start of README.md to separate HOW-TO-TEMPLATE.md",
+  "#aff59ced separate how-to": { "0": "@:DONE Move How-to from big comment at start of README.md to separate HOW-TO-TEMPLATE.md",
     "reason": { "0": "Due to growing length and complexity" },
     "benefit": { "0": "More distinguished display if not in comment" },
-    "improve": { "0": "@:RUNS En passant improving",
-      "no local": { "0": "@:TODO gh should be used for remote + local in one step, but template is agnostic" },
-      "basically npm": { "0": "@:TODO Assuming an npm package as goal => delete what is not needed" }
+    "improve": { "0": "@:DONE En passant improving",
+      "no local": { "0": "@:NOPE gh should be used for remote + local in one step, but template is agnostic => no opionation here" },
+      "basically npm": { "0": "@:DONE Assuming an npm package as goal => delete what is not needed" }
     }
   },
   "#65acff4d license.txt": { "0": "@:DONE LICENSE file with '.txt'",
