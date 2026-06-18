@@ -13,7 +13,7 @@ const checkFileExists=function(file=''){
   errorExit(`The requested file "${file}" is not available`);
 }
 
-const isBinary=function(file=''){
+const isBinaryFile=function(file=''){
   const myFd=openSync(file,'r');
   let sampleLength=128;
   if(statSync(file).size<sampleLength) sampleLength=statSync(file).size;
@@ -77,7 +77,7 @@ checkFileExists(myFile);
 
 print(`"${myFile}" is a ${isDir(myFile)?'dir':'file'}`);
 
-print(`"${myFile}" is a ${isBinary(myFile)?'binary':'text'} file`);
+print(`"${myFile}" is a ${isBinaryFile(myFile)?'binary':'text'} file`);
 
 exit();
 
