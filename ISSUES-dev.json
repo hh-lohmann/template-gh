@@ -106,6 +106,16 @@
   "#fd129218 license short": { "0": "@:DONE README: License: license short name ('MIT' etc.) to simplify things" },
   "#85f5a24b endspacer": { "0": "@:DONE Add #html-endspacer" },
   "#caeabe61 readme-references": { "0": "@:DONE Add #readme-references => replacing informal approach" },
+  "#ab7e7b38 release script": { "0": "@:TODO: npm script 'release'",
+    "reason": { "0": "Automate steps to make a release version from a dev state",
+      "reason": { "0": "Prevent forgetting things" }
+    },
+    "no push": { "0": "! Not pushing, just copying to release worktree to review things there" },
+    "npm instead of shell": { "0": "npm instead of shell for portability" },
+    "package_release.json": { "0": "@:TODO 'package_release.json' as copy template, 'package.json' as real dev package.json => required for npm script" },
+    "set version": { "0": "@:TODO Set version according to package.json to file / RegEx pair defined in package.json" },
+    "copy files": { "0": "@:TODO Copy files according to package.json" }
+  },
   "#aff59ced separate how-to": { "0": "@:RUNS Move How-to from big comment at start of README.md to separate HOW-TO-TEMPLATE.md",
     "reason": { "0": "Due to growing length and complexity" },
     "benefit": { "0": "More distinguished display if not in comment" },
