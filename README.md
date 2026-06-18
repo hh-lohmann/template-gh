@@ -140,14 +140,11 @@ Pick for your preferred package manager:
   * ...license-shortname... (see [LICENSE.txt](LICENSE.txt))
 
 
+<!-- see https://hh-lohmann.github.io/readme-references -->
 ## References
 
-<!--???? Sources to refer to in text by GFM Markdown internal links (cf. https://github.github.com/gfm/) -->
-
-<!--???? IMPORTANT: the "<" / ">" around URLs are the Markdown markup for clickable links, deleting them may lead to simple text strings (depending on the Markdown interpreter) -->
-
 ### ...authors...: ...title...
-  * ...info-about-source...
+  * ...short description / contextualization...
   * <...https://url-for-source...>
 
 
