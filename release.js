@@ -1,8 +1,11 @@
 // @ts-check
 
-const pkg=require('./package.json');
-const { existsSync, statSync }=require('node:fs');
-const process=require('node:process');
+import {Buffer} from 'node:buffer';
+import {existsSync,openSync,readSync,statSync} from 'node:fs';
+import {exit} from 'node:process';
+
+import pkg from './package.json' with { type: "json" };
+
 const release_worktree='./00_wt_release-main';
 
 const checkFileExists=function(file=''){
@@ -10,14 +13,19 @@ const checkFileExists=function(file=''){
   errorExit(`The requested file "${file}" is not available`); 
 }
 
-const checkIsDir=function(file=''){
+const isBinary=function(file=''){
+  
+
+}
+
+const isDir=function(file=''){
   if(statSync(file).isDirectory()) return true;
   return false;
 }
 
-const checkPkgVersionDiffers=function(){
-  const pkg_release=require(`./${release_worktree}/package.json`);
-  if(pkg.version===pkg_release.version) return true;
+const checkPkgVersionDiffers=async function(){
+  checkFileExists(release_worktree+'/package.json');
+  if(pkg.version!==(await import(release_worktree+'/package.json',{with:{type: 'json'}})).default.version) return true;
   errorExit(`The defined version "${pkg.version}" is the same as the already released one`); 
 }
 
@@ -34,7 +42,7 @@ const errorExit=function(msg='(unknown)'){
   print('>');
   print('>');
   print('');
-  process.exit()
+  exit()
 }
 
 const print=function(content='',indent=4){
@@ -54,13 +62,13 @@ const printHeader=function(){
 
 printHeader();
 checkPkgVersionNpmValid();
-// checkPkgVersionDiffers();
+await checkPkgVersionDiffers();
 
 const myFile='./xz';
 
 checkFileExists(myFile);
 
-print(checkIsDir(myFile)?'dir':'file');
+print(isDir(myFile)?'dir':'file');
 
 
 console.log(
