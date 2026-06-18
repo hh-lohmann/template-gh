@@ -2,7 +2,7 @@
 
 This repo is a [template repository](#github-docs-creating-a-template-repository) to intialize new GitHub repos.
 
-The repo design targets at creating [npm packages](#npm-docs-about-packages) - to use it for other pursposes delete unnecessary stuff (see below).
+The repo design targets at creating [npm packages](#npm-docs-about-packages) and setting up GitHub Pages for it - to use it for other pursposes delete unnecessary stuff (see below).
 
 This file is meant as a checklist for doing so. You may delete every fulfilled step and after completion delete this file totally. In case you could restore it every time from this template repo on GitHub.
 
@@ -13,96 +13,102 @@ Choose one of the following:
 
   * In GitHub Web GUI: Via buttons "New" in repo list or "+" in the upper right corner or directly with URL <https://github.com/new> and choosing "Start with a template"
     * Creates repo on GitHub that can be cloned locally later
+    * Branch and remote name by GitHub defaults
 
-  * With GitHub CLI gh
+  * With GitHub CLI [gh repo create](#github-gh-cli-repo-create):
+    ```shell
+      gh repo create "name" "--private" | "--public" -p https://github.com/hh-lohmann/template-gh
+    ```
+    * Creates repo on GitHub that can be cloned locally later
+    * With `--clone` automated cloning after creation
+    * Branch and remote name by GitHub defaults
 
-  * With Git: Clone this repo locally and delete .git ... #git-clone-to-new-repo ...
+  * With npm package [git-clone-to-new-repo](#npm-package-git-clone-to-new-repo)
+    * Creates local repo to be pushed (after [adjusting](#adjust-new-repo)) to an empty GitHub repo you created on your own
+    * Branch and remote name by your choice
+
+  * With pure Git: Clone this repo locally and delete .git
     * To be pushed (after [adjusting](#adjust-new-repo)) to an empty GitHub repo you created on your own
+
+
+## Files in template
+
+  * _config.yml
+    * Settings for rendering on GitHub Pages
+    * Do not touch if you do not know exactly what you are doing
+
+  * .gitignore
+    * Do not touch if you do not know exactly what you are doing
+
+  * LICENSE.txt---*
+    * LICENSE.txt files to apply per project content
+    * Details see below
+   * Available variants:
+      * LICENSE.txt---MIT
+        * for software
+      * LICENSE.txt----Creative Commons CC-BY 4.0
+        * for articles, blog posts, etc.
+
+  * package.json
+    * Settings for npm project
+
+  * demos
+    * Rough scaffold for demos for an npm software package
+
+  * tests
+    * Folder to host tests for an npm software package
+    * ...@:TODO create folder and at least dummy content
+
+  * ISSUES.json
+    * TODO / Task Tracking / Planning for creating / maintaining the actual project
+    * No fixed entry structure, but always programmatically parsable due to being JSON
+
+  * README.md (this file)
 
 
 ## Adjust new repo
 
-...
+  * **Over all files before anything else**: replace placeholders
+    * `...year...` by current year (or whatever fits)
+    * `...author...` by your name (or whatever fits)
+    * `...email...` by your address (or whatever fits)
+    * `...project-name...` with the name of your project = repo = npm-package
+      * ! Must be a valid npm [package name](#npm-docs-package-name)
+    * `...description...` with a one-line description for your project
+      * Must be suitable to be used in the [npm package registry](#npm-docs-registry)
+    * `...version...` by a valid [npm package version](#npm-docs-package-version)
+    * `...repo-owner...` with the GitHub user / organisation that hosts the repo
+    * `...project-title...` with an informal descriptive title for your project
+      * ! Not to confuse with `...project-name...`
 
+  * LICENSE.txt:
+    * Note: exposing no license may hinder usage
+    * Choose appropriate LICENSE.txt---XY
+      * If the given options do not fit: Get alternative from https://choosealicense.com/
+      * Delete other LICENSE.txt--* files
+      * Over all files: replace placeholder `...license-shortname...` with XY
+      * Rename LICENSE.txt---XY to LICENSE.txt 
+    * ! Any other changes except of verbatim text may make LICENSE invalid
 
--------
+  * .gitignore
+    * Add files / patterns
+    * ! Note that exclusion for privacy (= not exposing sensitive contents to remotes) has always to be defined per case
+    * ! Delete predefined files / patterns only if you know what you are doing
+      * Note that superfluous entries are less harmful than missing ones
 
-...
+  * package.json
+    * Should also be used for "meta information" if no publication for npm is planned
+    * "homepage" is predefined for the GitHub Pages rendering of the actual project since rich documentation often collides with the (sensible) restrictions in GitHub's repo view, so the Pages rendering is ofter the better entrance
+    * Adjust defaults if necessary
+    * ! Delete predefined entries only if you know what you are doing
+      * Note that superfluous entries are less harmful than missing ones
 
+  * ISSUES.json
+    * Keep the entry `"i": "ISSUES"` meaning "is an ISSUES files"
+    * Note that this file is meant for development only, you should delete it from "release" branches
 
-The template consists of the files
-
-  - _config.yml
-    - Settings for rendering on GitHub Pages
-    - Do not touch if you do not know exactly what you are doing
-
-  - demos
-    - ...
-
-  - LICENSE.txt---MIT
-    - for software
-    - see below
-
-  - LICENSE.txt----Creative Commons CC-BY 4.0
-    - for articles, blog posts, etc.
-    - see below
-
-  - .gitignore
-
-  - package.json
-
-  - ISSUES.json
-    - TODO / Task Tracking / Planning for creating / maintaining the actual project
-    - No fixed entry structure, but always programmatically parsable due to being JSON
-
-  - README.md (this file)
-
-Usage of full template:
-
-  - demos
-    - ...project-title... like in README
-
-  - LICENSE.txt:
-    - Note: exposing no license may hinder usage
-    - Choose appropriate LICENSE.txt---XY
-      - Delete other LICENSE.txt--- files
-      - Replace "...license-shortname..." placeholder in README.md with XY
-      - Rename LICENSE.txt---XY to LICENSE.txt 
-    - Replace "...year..." appropriately
-    - Replace "...author..." appropriately
-      - "...author..." should match with "author.name" in package.json and "...author..." in README.md (see below)
-    - Replace "...email..." appropriately
-      - "...email..." should match with "author.email" in package.json and "...email..." in README.md (see below)
-    - ! Any other changes except of verbatim text may make LICENSE invalid
-    - If the given MIT license does not fit: Get alternative from https://choosealicense.com/
-
-  - .gitignore
-    - Add files / patterns
-    - ! Note that exclusion for privacy (= not exposing sensitive contents to remotes) has always to be defined per case
-    - ! Delete predefined files / patterns only if you know what you are doing
-      - Note that superfluous entries are less harmful than missing ones
-
-  - package.json
-    - Should also be used for "meta information" if no publication for npm is planned
-    - "name" entry should match with "...project-name..." in ISSUES.json and in README.md (see below)
-    - "description" should match with "...description..." in README.md (see below)
-    - Replace "..." placeholders with content or delete the respective entry
-      - Replace "...project-name..." with the value you have set for the "name" entry
-      - Replace "...repo-owner..." with the GitHub user / organisation that hosts the repo
-    - "author.name" should match with "...author..." in LICENSE.txt and "...author..." in README.md (see below)
-    - "author.email" should match with "...email..." in LICENSE.txt and "...email..." in README.md (see below)
-    - "homepage" is predefined for the GitHub Pages rendering of the actual project since rich documentation often collides with the (sensible) restrictions in GitHub's repo view, so the Pages rendering is ofter the better entrance
-    - Adjust defaults for "type" and "exports" if necessary
-    - ! Delete predefined entries only if you know what you are doing
-      - Note that superfluous entries are less harmful than missing ones
-
-  - ISSUES.json
-    - Keep the entry `"i": "ISSUES"` meaning "is an ISSUES files"
-    - Replace "...project-name..." for "o" (meaning "ISSUES on") identically to the "name" entry of package.json and "...project-name..." in README.md (see below)
-    - Note that this file is meant for development only, you should delete it from "release" branches
-
-  - README.md (this file)
-    - See below
+  * README.md (this file)
+    * See below
 
 
 Usage of this file as README.md for actual repo:
@@ -111,31 +117,44 @@ Usage of this file as README.md for actual repo:
 
       > HTML comments starting with "<!--????" (like this one) are tips / infos and may be deleted (other comments may be literal parts of the template)
 
-  - Delete unused sections ("## XY")
+  * Delete unused sections ("## XY")
 
-  - Replace "...license-shortname..." with the common short name of the chosen license (e.g. "MIT", "CC-BY 4.0")
+  * Replace `[...scope/path...]` placeholders with potential npm "@" scope (e.g. "@your-name/") or GitHub repo owner path (e.g. "your-name/") or delete them
 
-  - Replace "...repo-owner..." according to package.json
+  * Replace placeholders surrounded by `...` with content
 
-  - Replace "...project-name..." according to package.json and ISSUES.json
+  * Replace lines starting with `...` by content or delete them
 
-  - Replace `[...scope/path...]` placeholders with potential npm "@" scope (e.g. "@your-name/") or GitHub repo owner path (e.g. "your-name/") or delete them
-
-  - Replace placeholders surrounded by "..." with content
-
-  - Replace lines starting with "..." by content or delete them
-
-  - Add sections, change order etc. according to your needs
+  * Add sections, change order etc. according to your needs
 
 
 ## References
 
-##### GitHub: New repository
+### GitHub: New repository
   * GUI for creating a new repository on GitHub
   * <https://github.com/new>
 
-##### GitHub Docs: Creating a template repository
+### GitHub Docs: Creating a template repository
   * <https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-template-repository>
 
-##### npm Docs: About packages
+### GitHub gh CLI: repo create
+  * <https://cli.github.com/manual/gh_repo_create>
+
+### npm Docs: About packages
   * <https://docs.npmjs.com/about-packages-and-modules#about-packages>
+
+### npm Docs: Package name
+  * <https://docs.npmjs.com/cli/v11/configuring-npm/package-json#name>
+
+### npm Docs: Package version
+  * <https://docs.npmjs.com/cli/v8/configuring-npm/package-json#version>
+
+### npm Docs: Registry
+  * <https://docs.npmjs.com/cli/v8/using-npm/registry>
+
+### npm package: git-clone-to-new-repo
+  * Clone Git repo to new one with no connections to the original
+  * <https://hh-lohmann.github.io/git-clone-to-new-repo/>
+
+<!-- see https://hh-lohmann.github.io/html-endspacer -->
+<p id="endspacer" data-version="0.2.0" title="Endspacer - helps to align scrolling and positioning link targets | Scroll up to content or click / touch to jump to page top" align="center"><a href="#top"><img alt="Endspacer: './markdown-assets/endspacer.png' missing - see https://hh-lohmann.github.io/html-endspacer" src="./markdown-assets/endspacer.png" height="1000" width="100%"><br>[top]</a></p>
