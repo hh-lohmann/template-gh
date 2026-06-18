@@ -106,13 +106,13 @@
   "#fd129218 license short": { "0": "@:DONE README: License: license short name ('MIT' etc.) to simplify things" },
   "#85f5a24b endspacer": { "0": "@:DONE Add #html-endspacer" },
   "#caeabe61 readme-references": { "0": "@:DONE Add #readme-references => replacing informal approach" },
-  "#ab7e7b38 release script": { "0": "@:TODO: npm script 'release'",
+  "#ab7e7b38 release script": { "0": "@:RUNS: npm script 'release'",
     "reason": { "0": "Automate steps to make a release version from a dev state",
       "reason": { "0": "Prevent forgetting things" }
     },
     "no push": { "0": "! Not pushing, just copying to release worktree to review things there" },
     "npm instead of shell": { "0": "npm instead of shell for portability" },
-    "package___release.json": { "0": "@:TODO 'package___release.json' as copy template for release 'package.json', 'package.json' in dev 'real'=> required for npm script" },
+    "package___release.json": { "0": "@:DONE 'package___release.json' as copy template for release 'package.json', 'package.json' in dev 'real'=> required for npm script" },
     "ISSUES___release.json": { "0": "@:TODO 'ISSUES___release.json' as copy template for release 'ISSUES.json', 'ISSUES.json' in dev 'real' => required for npm script" },
     "set version": { "0": "@:TODO Set version according to package.json to file / RegEx pair defined in package.json" },
     "copy files": { "0": "@:TODO Copy files according to package.json" }
