@@ -40,6 +40,14 @@ const checkPkgVersionNpmValid=function(){
   errorExit(`The defined version "${pkg.version}" is not suitable for a release`);
 }
 
+const doCopying=function(){
+  print('Copying changed defined files ...',1);
+}
+
+const doVersioning=function(){
+  print('Versioning defined files ...',1);
+}
+
 const errorExit=function(msg='(unknown)'){
   print('');
   print('>');
@@ -51,8 +59,12 @@ const errorExit=function(msg='(unknown)'){
   exit()
 }
 
-const print=function(content='',indent=4){
-  console.log(`${' '.repeat(indent)}${content}`) ;
+const print=function(content='',linefeed=0,indent=4){
+  console.log(`${'\n'.repeat(linefeed)}${' '.repeat(indent)}${content}`) ;
+}
+
+const printFooter=function(){
+  print('',3);
 }
 
 const printHeader=function(){
@@ -79,19 +91,10 @@ print(`"${myFile}" is a ${isDir(myFile)?'dir':'file'}`);
 
 print(`"${myFile}" is a ${isBinaryFile(myFile)?'binary':'text'} file`);
 
-exit();
+doVersioning();
 
+doCopying();
 
-console.log(
-  `
-    Versioning defined files
-  `
-)
+print('to come ...',3);
 
-console.log(
-  `
-    Copy changed defined files
-  `
-)
-
-console.log('to come ...');
+printFooter();

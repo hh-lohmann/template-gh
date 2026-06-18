@@ -6,6 +6,8 @@ Source: https://github.com/hh-lohmann/template-gh
 
 See HOW-TO-TEMPLATE.md in this repo
 
+Version: 0.20.2
+
 -->
 
 # ...project-title...
