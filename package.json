@@ -6,12 +6,15 @@
     "name": "hh lohmann",
     "email": "hh.lohmann@gmail.com"
   },
-  "version": "0.20.1",
+  "version": "0.20.2-dev",
   "license": "MIT",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/hh-lohmann/template-gh.git"
   },
   "bugs": "https://github.com/hh-lohmann/template-gh/issues",
-  "homepage": "https://hh-lohmann.github.io/template-gh"
+  "homepage": "https://hh-lohmann.github.io/template-gh",
+  "scripts": {
+    "release": "node ./release.js"
+  }
 }
