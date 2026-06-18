@@ -1,8 +1,19 @@
 // @ts-check
 
 const pkg=require('./package.json');
+const { existsSync, statSync }=require('node:fs');
 const process=require('node:process');
 const release_worktree='./00_wt_release-main';
+
+const checkFileExists=function(file=''){
+  if(existsSync(file)) return true;
+  errorExit(`The requested file "${file}" is not available`); 
+}
+
+const checkIsDir=function(file=''){
+  if(statSync(file).isDirectory()) return true;
+  return false;
+}
 
 const checkPkgVersionDiffers=function(){
   const pkg_release=require(`./${release_worktree}/package.json`);
@@ -44,6 +55,13 @@ const printHeader=function(){
 printHeader();
 checkPkgVersionNpmValid();
 // checkPkgVersionDiffers();
+
+const myFile='./xz';
+
+checkFileExists(myFile);
+
+print(checkIsDir(myFile)?'dir':'file');
+
 
 console.log(
   `
