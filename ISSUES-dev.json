@@ -107,8 +107,10 @@
   "#aff59ced separate how-to": { "0": "@:RUNS Move How-to from big comment at start of README.md to separate HOW-TO-TEMPLATE.md",
     "reason": { "0": "Due to growing length and complexity" },
     "benefit": { "0": "More distinguished display if not in comment" },
-    "no local": { "0": "@:TODO gh should be used for remote + local in one step, but template is agnostic" },
-    "basically npm": { "0": "@:TODO Assuming an npm package as goal => delete what is not needed" }
+    "improve": { "0": "@:RUNS En passant improving",
+      "no local": { "0": "@:TODO gh should be used for remote + local in one step, but template is agnostic" },
+      "basically npm": { "0": "@:TODO Assuming an npm package as goal => delete what is not needed" }
+    }
   },
   "#65acff4d license.txt": { "0": "@:DONE LICENSE file with '.txt'",
     "reason": { "0": "Make it displayed directly by browsers" },

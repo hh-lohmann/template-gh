@@ -66,7 +66,7 @@ Usage of full template:
     - Note: exposing no license may hinder usage
     - Choose appropriate LICENSE.txt---XY
       - Delete other LICENSE.txt--- files
-      - Replace "...license-short-name..." placeholder in README.md with XY
+      - Replace "...license-shortname..." placeholder in README.md with XY
       - Rename LICENSE.txt---XY to LICENSE.txt 
     - Replace "...year..." appropriately
     - Replace "...author..." appropriately
@@ -113,7 +113,7 @@ Usage of this file as README.md for actual repo:
 
   - Delete unused sections ("## XY")
 
-  - Replace "...license-short-name..." with the common short name of the chosen license (e.g. "MIT")
+  - Replace "...license-shortname..." with the common short name of the chosen license (e.g. "MIT", "CC-BY 4.0")
 
   - Replace "...repo-owner..." according to package.json
 

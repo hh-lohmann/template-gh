@@ -7,7 +7,7 @@
     "email": "...email..."
   },
   "version": "...",
-  "license": "MIT",
+  "license": "...license-shortname...",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/...repo-owner.../...project-name....git"
