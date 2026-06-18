@@ -14,8 +14,48 @@ const checkFileExists=function(file=''){
 }
 
 const isBinary=function(file=''){
-  
+  const myFd=openSync(file,'r');
+  let sampleLength=128;
+  if(statSync(file).size<sampleLength) sampleLength=statSync(file).size;
+  let myBuffer=Buffer.alloc(sampleLength);
+  readSync(myFd,myBuffer,0,sampleLength,0);
 
+  const mySample=myBuffer.toString();
+  // console.log('###', file, statSync(file).size);
+  // console.log('DUGGA',JSON.stringify(mySample));
+  // console.log('EUGGA',JSON.stringify(mySample.replace(/[\u0000-\u0009,\u000B-\u000C,\u000E-\u0019]/g,'')));
+  // console.log('FUGGA',JSON.stringify(mySample)===JSON.stringify(mySample.replace(/[\u0000-\u0009,\u000B-\u000C,\u000E-\u0019]/g,''))?'text':'bin');
+
+  if(JSON.stringify(mySample)!==JSON.stringify(mySample.replace(/[\u0000-\u0009,\u000B-\u000C,\u000E-\u0019]/g,''))) return true;
+  return false; 
+
+
+  // exit();
+  return;
+  // .replace(/\n/g,'');
+
+  const mySample2=mySample.replace(/[\u0000-\u0019]/g,'');
+  console.log('ZUGGA',mySample===mySample2?'same':'different');
+  console.log('EUGGA','---------------------------------');
+  console.log('YUGGA',`"${mySample2}"`);
+  console.log('FUGGA','---------------------------------');
+  console.log('XUGGA',`"${mySample}"`);
+  console.log('GUGGA','---------------------------------');
+
+
+  console.log('AUGGA',`"${mySample}"`);
+  let myChars='';
+  for(let i=0;i<sampleLength;i++) {
+    myChars+=mySample.charAt(i);
+  }
+  console.log('BUGGA',`"${myChars}"`);
+
+  // console.log('BUGGA2',`"${myChars.replace(/[\u0000-\u0019]/g,'')}"`);
+
+  console.log('CUGGA',mySample===myChars?'same':'different');
+
+
+  exit();
 }
 
 const isDir=function(file=''){
@@ -64,11 +104,33 @@ printHeader();
 checkPkgVersionNpmValid();
 await checkPkgVersionDiffers();
 
-const myFile='./xz';
+// const myFile='/home/hh-skladby/Downloads/comdirect_1028682833_20260317-0915.csv';
+const myFile='./README.md';
 
 checkFileExists(myFile);
 
-print(isDir(myFile)?'dir':'file');
+print(`"${myFile}" is a ${isDir(myFile)?'dir':'file'}`);
+
+// isBinary(myFile);
+// isBinary('./README.md');
+// isBinary('/home/hh-skladby/Downloads/comdirect_1028682833_20260317-0915.csv');
+// isBinary('./xz');
+// isBinary('./testo.md');
+// isBinary('./markdown-assets/endspacer.png');
+
+[
+  './README.md',
+  '/home/hh-skladby/Downloads/comdirect_1028682833_20260317-0915.csv',
+  '/home/hh-skladby/Downloads/QPUUE7169.MOV',
+  '/home/hh-skladby/Downloads/armo-immo-lastschriftmandat-online-bestaetigung.pdf',
+  './testo.md','./markdown-assets/endspacer.png'
+]
+.forEach(value=>{
+  console.log(value,'is a',isBinary(value)?'binary':'text','file');
+})
+
+
+exit();
 
 
 console.log(
