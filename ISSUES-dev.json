@@ -112,8 +112,8 @@
     },
     "no push": { "0": "! Not pushing, just copying to release worktree to review things there" },
     "npm instead of shell": { "0": "npm instead of shell for portability" },
-    "package_release.json": { "0": "@:TODO 'package_release.json' as copy template for release 'package.json', 'package.json' in dev 'real'=> required for npm script" },
-    "ISSUES_release.json": { "0": "@:TODO 'ISSUES_release.json' as copy template for release 'ISSUES.json', 'ISSUES.json' in dev 'real' => required for npm script" },
+    "package___release.json": { "0": "@:TODO 'package___release.json' as copy template for release 'package.json', 'package.json' in dev 'real'=> required for npm script" },
+    "ISSUES___release.json": { "0": "@:TODO 'ISSUES___release.json' as copy template for release 'ISSUES.json', 'ISSUES.json' in dev 'real' => required for npm script" },
     "set version": { "0": "@:TODO Set version according to package.json to file / RegEx pair defined in package.json" },
     "copy files": { "0": "@:TODO Copy files according to package.json" }
   },
