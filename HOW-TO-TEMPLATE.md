@@ -52,6 +52,12 @@ Choose one of the following:
   * package.json
     * Settings for npm project
 
+  * markdown-assets
+    * Assets for displaying Markdown, here: README.md
+    * Can be used for future assets
+    * Contains the endspacer.png for the [Endspacer](#endspacer-adjust-scrolling-and-focusing) utilized in README.md
+    * Do not touch if you do not know exactly what you are doing
+
   * demos
     * Rough scaffold for demos for an npm software package
 
@@ -103,6 +109,9 @@ Choose one of the following:
     * ! Delete predefined entries only if you know what you are doing
       * Note that superfluous entries are less harmful than missing ones
 
+  * markdown-assets
+    * Do not touch if you do not know exactly what you are doing
+
   * ISSUES.json
     * Keep the entry `"i": "ISSUES"` meaning "is an ISSUES files"
     * Note that this file is meant for development only, you should delete it from "release" branches
@@ -117,6 +126,10 @@ Choose one of the following:
 
 
 ## References
+
+### Endspacer: Adjust scrolling and focusing
+  * Endspacer: Adjust scrolling and focusing internal link targets by functional space at the end of an HTML document
+  * <https://hh-lohmann.github.io/html-endspacer/>
 
 ### GitHub: New repository
   * GUI for creating a new repository on GitHub

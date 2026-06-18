@@ -70,6 +70,9 @@
     "#ef965e05 .gitignore": { "0": "@:DONE .gitignore file template",
       "1": { "0": "Cf. #github-gitignore-templates" },
       "#2e3fd52e Git worktrees": { "0": "@:DONE worktrees => '/00_wt_*'" }
+    },
+    "#68c109bf markdown-assets": { "0": "@:DONE markdown-assets/endspacer.png for #html-endspacer",
+      "how-to": { "0": "@:TODO Describe in HOW-TO-TEMPLATE.md" }
     }
   },
   "github": { "0": "@:DONE GitHub settings",
