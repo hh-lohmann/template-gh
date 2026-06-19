@@ -76,16 +76,25 @@ Choose one of the following:
 
   * **Over all files before anything else**: replace placeholders
     * `...year...` by current year (or whatever fits)
+      * e.g.: `2024`
     * `...author...` by your name (or whatever fits)
+      * e.g.: `Joe Doe`
     * `...email...` by your address (or whatever fits)
+      * e.g.: `joe.doe@example.com`
     * `...project-name...` with the name of your project = repo = npm-package
       * ! Must be a valid npm [package name](#npm-docs-package-name)
+      * e.g.: `my-fantastic-project`
     * `...description...` with a one-line description for your project
       * Must be suitable to be used in the [npm package registry](#npm-docs-registry)
+      * e.g.: `Doing fantastic things, without necessity to hussle with planning`
     * `...version...` by a valid [npm package version](#npm-docs-package-version)
+      * e.g.: `5.0.23`
     * `...repo-owner...` with the GitHub user / organisation that hosts the repo
+      * e.g.: `joe-doe`
     * `...project-title...` with an informal descriptive title for your project
       * ! Not to confuse with `...project-name...`
+      * May be identical to `...description...` (if fitting)
+      * e.g.: `Approach fantastic things without losing time for planning`
 
   * LICENSE.txt:
     * Note: exposing no license may hinder usage
