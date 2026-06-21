@@ -68,7 +68,7 @@ const printFooter=function(){
 }
 
 const printHeader=function(){
-  print(`#   Releasing > ${pkg.name} < to worktree ${release_worktree}`);
+  print(`#   Transfering > ${pkg.name} < to worktree ${release_worktree}`);
   print(`#   Version: > ${pkg.version} <`);
   print(`#`);
   print(`#   - ! Nothing will be pushed`);
