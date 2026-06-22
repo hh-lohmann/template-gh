@@ -87,6 +87,10 @@
     },
     "#68c109bf markdown-assets": { "0": "@:DONE markdown-assets/endspacer.png for #html-endspacer",
       "how-to": { "0": "@:TODO Describe in HOW-TO-TEMPLATE.md" }
+    },
+    "#cc5d4005 demos": { "0": "@:RUNS Demos",
+      "files": { "0": "@:RUNS Demos" },
+      "how-to": { "0": "@:TODO How-to" }
     }
   },
   "github": { "0": "@:DONE GitHub settings",
