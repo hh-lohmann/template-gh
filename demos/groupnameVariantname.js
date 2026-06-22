@@ -1,6 +1,6 @@
 // @ts-check
 
-import { ..function-to-demo... } from '../index.js';
+import { ..functionality... } from '../index.js';
 
 /** ~~oneline description~~
  *  * ~~optional: details as Markdown list~~
@@ -16,7 +16,9 @@ import { ..function-to-demo... } from '../index.js';
  * @author ~~fullname~~ <~~email~~>}
  * @type { ( ~~name~~: ~~type~~ ) => ~~type~~ }
  */
-export const ...demo-function... = function(targetEl,onEnd=()=>{},...){
+export const ...groupnameVariantname... = function(targetEl,onEnd=()=>{},...){
+    ...
+  targetEl...=...
   ...
-  if(onEnd){...}
+  if(onEnd) ...onEnd(...)...;
 }

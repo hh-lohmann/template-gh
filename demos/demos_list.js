@@ -1,1 +1,1 @@
-export { ...demo... } from './...demo....js'
+export { ...groupnameVariantname... } from './...groupnameVariantname....js'

@@ -89,6 +89,9 @@
       "how-to": { "0": "@:TODO Describe in HOW-TO-TEMPLATE.md" }
     },
     "#cc5d4005 demos": { "0": "@:RUNS Demos",
+      "node vs web": { "0": "! Using Node libraries makes web / browser demos impossible",
+       "no bug": { "0": "NB: Of course using Node libraries should be rather a bug than a necessity, e.g. file system operations" }
+      },
       "files": { "0": "@:RUNS Demos" },
       "how-to": { "0": "@:TODO How-to" }
     }
