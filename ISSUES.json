@@ -62,7 +62,13 @@
       }
     },
     "#32e99f99 ISSUES.json": { "0": "@:DONE ISSUES.json",
-      "#ISSUES___release.json": { "0": "To be copied from +#969d5c15 ISSUES___release.json by +#ab7e7b38 dev to release" }
+      "#ISSUES___release.json": { "0": "To be copied from +#969d5c15 ISSUES___release.json by +#ab7e7b38 dev to release" },
+      "reroute": { "0": "@:WAIT Add '__REROUTE' as given entry",
+        "wait_for": { "0": "#jiobag-json-is_on_by_at_go" }
+      },
+      "references": { "0": "@:WAIT Add 'References' as given entry",
+        "wait_for": { "0": "#jiobag-json-is_on_by_at_go" }
+      }
     },
     "#5a674af4 package.json": { "0": "@:DONE package.json",
       "package___release.json": { "0": "To be copied from +#7d99904e package___release.json by +#ab7e7b38 dev to release" }
@@ -170,18 +176,6 @@
       "how-to": { "0": "@:OBSL Add to HOW-TO-TEMPLATE => nothing to do" }
     }
   },
-  "References": { "0": "",
-    "#choosealicense-mit": { "0": "Choose a License: MIT License",
-      "url": "https://choosealicense.com/licenses/mit/"
-    },
-    "#github-gitignore-templates": { "0": "GitHub: A collection of .gitignore templates",
-      "url": "https://github.com/github/gitignore"
-    },
-    "#github-license-file": { "0": "",
-      "url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository#determining-the-location-of-your-license"
-    },
-    "#npm-contributing-packages": { "0": "npm Docs: Contributing packages to the registry",
-      "url": "https://docs.npmjs.com/packages-and-modules/contributing-packages-to-the-registry"
-    }
-  }
+  "References": {},
+  "__REROUTE": {}
 }
