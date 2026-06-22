@@ -39,17 +39,17 @@
       "#b7c742b8": { "0": "@:DONE Remove section 'Errors'",
         "superfluous": { "0": "Errors to be presented to users => 'Return values', other ways for those to be presented to devs" }
       },
-      "#8a01f3da order": { "0": "@:DONE  README: section order: 'Details' after 'Installation'" },
-      "#a4dc8332 naming": { "0": "@:DONE  README: section names more modern with JSDoc terms: 'Options' => 'Parameters', 'Return values' => 'Returns'"},
+      "#8a01f3da order": { "0": "@:DONE README: section order: 'Details' after 'Installation'" },
+      "#a4dc8332 naming": { "0": "@:DONE README: section names more modern with JSDoc terms: 'Options' => 'Parameters', 'Return values' => 'Returns'"},
       "#9dbef4ac demo": { "0": "@:DONE Outsource explanation for demo release vs. dev switch" },
-      "#55f7c1eb naming": { "0": "@:DONE  README: section name 'See also' => 'References'",
+      "#55f7c1eb naming": { "0": "@:DONE README: section name 'See also' => 'References'",
         "reason": { "0": "'References' more neutral / general" }
       },
       "#900ce936 yarn": { "0": "@:DONE Info on installing with Yarn: details may depend on Yarn version",
         "downgrade": { "0": "@:DONE Downgrade Yarn in list to mark as special case" }
       },
       "#a5e685f3 cli vs. lib": { "0": "@:DONE Distinguish: project is CLI vs. library" },
-      "#94834024 section caution": { "0": "@:DONE  README: section 'Caution' if risky things are possible or implied" },
+      "#94834024 section caution": { "0": "@:DONE README: section 'Caution' if risky things are possible or implied" },
       "#73cd5fae pages switch": { "0": "@:DONE Direct link to GitHub Pages version for better UI" },
       "#70928530 readme license": { "0": "@:DONE README: section 'LICENSE'",
         "reason": { "0": "Only GitHub repo view displays license automated" },
