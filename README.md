@@ -69,6 +69,7 @@ Version: 0.20.2
 ## Demo
 
 <!--???? Downloadable and / or interactive use case(s) for exposed function(s) / executable(s)
+    - Download to execute if no dependencies beside Node.js libraries
     - NB: Usage of Node.js libraries restricts to show code with download option
 -->
 
