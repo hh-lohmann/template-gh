@@ -1,12 +1,12 @@
-/*???? Executable in browser */
+/* Executable in browser */
 export { ...groupnameVariantname... } from './...groupnameVariantname....js'
 
-/*???? Executable with Node / Bun */
+/* Executable with Node / Bun */
 export const downloadExec=[
   './...groupnameVariantname....js'
 ]
 
-/*???? Download only */
+/* Download only */
 export const downloadOnly=[
   './...groupnameVariantname....js'
 ]
