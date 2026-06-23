@@ -68,7 +68,9 @@ Version: 0.20.2
 
 ## Demo
 
-<!--???? Interactive use case(s) for exposed function(s) / executable(s) -->
+<!--???? Downloadable and / or interactive use case(s) for exposed function(s) / executable(s)
+    - NB: Usage of Node.js libraries restricts to show code with download option
+-->
 
 <!-- see https://hh-lohmann.github.io/github-readme-demos-switch -->
 <p id="github_readme_demos_switch">
