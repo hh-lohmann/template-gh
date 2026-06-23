@@ -93,6 +93,7 @@
       "node vs web": { "0": "! Using Node libraries makes web / browser demos impossible",
        "no bug": { "0": "NB: Of course using Node libraries should be rather a bug than a necessity, e.g. file system operations" }
       },
+      "not npm": { "0": "! +#e23418b6 No demos in npm version" },
       "files": { "0": "@:RUNS Demos" },
       "how-to": { "0": "@:TODO How-to" }
     },
@@ -137,10 +138,11 @@
   "#fd129218 license short": { "0": "@:DONE README: License: license short name ('MIT' etc.) to simplify things" },
   "#85f5a24b endspacer": { "0": "@:DONE Add #html-endspacer" },
   "#caeabe61 readme-references": { "0": "@:DONE Add #readme-references => replacing informal approach" },
-  "#ab7e7b38 dev to release": { "0": "@:RUNS: npm script 'release' = 'dev-to-release.js'",
+  "#ab7e7b38 dev-to-release": { "0": "@:RUNS: npm script 'release' = 'dev-to-release.js'",
     "reason": { "0": "Automate steps to make a release version from a dev state",
       "reason": { "0": "Prevent forgetting things" }
     },
+    "cf dev-to-npm": { "0": "Cf. +#e23418b6 dev-to-npm" },
     "file name vs call": { "0": "! Different names for contextual clarity: npm call 'release', file name 'dev-to-release.js', internal 'dev_to_release'"},
     "no push": { "0": "! Not pushing, just copying releasable state to release worktree to review things there" },
     "npm instead of shell": { "0": "npm instead of shell for portability" },
@@ -149,6 +151,17 @@
     "script": { "0": "@:RUNS Create script",
       "set version": { "0": "@:TODO Set package.json.version to file / RegEx pair defined in package.json.dev_to_release.versioning" },
       "copy files": { "0": "@:TODO Copy files according to package.json.dev_to_release.copy" }
+    }
+  },
+  "#e23418b6 dev-to-npm": { "0": "@:TODO npm script 'npm' = 'npm-to-release'",
+    "cf dev-to-release": { "0": "Cf. +#ab7e7b38 dev-to-release" },
+    "no demos": { "0": "@:TODO No demos in npm version",
+      "reason": { "0": "Keep installation size and complexity small" },
+      "gh pages": { "0": "GitHub Pages view (= project homepage) should be the place for demos" }
+    },
+    "no tests": { "0": "@:TODO No tests in npm version",
+      "reason": { "0": "Keep installation size and complexity small" },
+      "release": { "0": "Release should be the place for tests" }
     }
   },
   "#aff59ced separate how-to": { "0": "@:DONE Move How-to from big comment at start of README.md to separate HOW-TO-TEMPLATE.md",
