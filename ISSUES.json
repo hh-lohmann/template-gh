@@ -95,6 +95,12 @@
       },
       "files": { "0": "@:RUNS Demos" },
       "how-to": { "0": "@:TODO How-to" }
+    },
+    "#32d44bb2 index.js": { "0": "@:TODO index.js",
+      "reason": { "0": "NB: npm first + valuable to scaffold interdepencies to types.d.ts" }
+    },
+    "#615c18e7 types.d.ts": { "0": "@:TODO types.d.ts",
+      "reason": { "0": "NB: npm first + valuable to scaffold interdepencies to index.js" }
     }
   },
   "github": { "0": "@:DONE GitHub settings",
