@@ -57,7 +57,7 @@ const createDemoButtonStart = function(demo,outputArea){
   myEl.onclick=()=>{
     buttonsDisable(true,myEl);
     // @ts-ignore
-    demos[demo](outputArea,(res)=>buttonsDisable(false,myEl));
+    demos.sourceBrowser[demo](outputArea,(res)=>buttonsDisable(false,myEl));
   }
   return myEl;
 }
@@ -72,6 +72,51 @@ const createDemoOutput = function(id){
   return myEl;
 }
 
+const getDemoType=function(demo=''){
+  const myTypes=[
+    ['sourceBrowser','function'],
+    ['sourceNode','array'],
+    ['sourceInstalled','array']
+  ]
+  for(let i=0;i<myTypes.length;i++){
+    if(!Object.hasOwn(demos,myTypes[i][0])) continue;
+    if(myTypes[i][1]==='function'){
+      // @ts-ignore
+      if(Object.hasOwn(demos[myTypes[i][0]],demo)) return myTypes[i][0];
+    }
+    if(myTypes[i][1]==='array'){
+      // @ts-ignore
+      if(demos[myTypes[i][0]].includes(`./${demo}.js`)) return myTypes[i][0];
+    }
+  }
+  return '';
+}
+
+/** @type {(elem:Element,demo:string,type:string)=>void} */
+const showSourcecode=function(elem,demo,type){
+  // return;
+  const myContent=document.createElement('div');
+  myContent.className='info';
+  const myOutput=document.createElement('div'); 
+  // @ts-ignore
+  myOutput.appendChild(document.querySelector('.demo .placeholder').cloneNode(true)); 
+  elem.replaceChildren(myContent,myOutput);
+  fetch(`./${demo}.js`)
+  .then(res=>res.text())
+  .then(res=>{
+    console.log(res);
+    const myChild=document.createElement('pre');
+    myChild.innerText=res;
+    myOutput.replaceChildren(myChild);
+  })
+  if(type==='sourceNode'){
+    myContent.innerText='Download this code and run it with Node / Bun';
+  }
+  if(type==='sourceInstalled'){
+    myContent.innerText='This code is part of the installed package';
+  }
+}
+
 const hydrateDemosPage = function(){
   document.querySelectorAll('.demos>.group')
   .forEach((value)=>{
@@ -82,11 +127,18 @@ const hydrateDemosPage = function(){
       const demoName=groupName+variantName.charAt(0).toUpperCase()+variantName.slice(1);
       const demoArea=document.querySelector('.'+groupName+'>.'+variantName+'>.demo');
       if(!demoArea) return;
-      if(!Object.keys(demos).includes(demoName)){
+
+      const demoType=getDemoType(demoName);
+      if(demoType===''){
         demoArea.innerHTML='demo not found';
         return;
       }
-      createDemo(demoArea,demoName);
+      if(demoType==='sourceBrowser'){
+        createDemo(demoArea,demoName);
+        return;
+      }
+      showSourcecode(demoArea,demoName,demoType);
+
     })
   })
 }

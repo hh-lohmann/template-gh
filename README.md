@@ -68,9 +68,21 @@ Version: 0.20.2
 
 ## Demo
 
-<!--???? Downloadable and / or interactive use case(s) for exposed function(s) / executable(s)
-    - Download to execute if no dependencies beside Node.js libraries
-    - NB: Usage of Node.js libraries restricts to show code with download option
+<!--???? Sources and / or interactive demos for use case(s)
+    - According to local requirements (dependencies, Node libraries, files):
+      - no locals requirements: Directly executable in browser
+        - demos_list: sourceBrowser
+        - Display: Demo output
+        - Buttons: Start Demo, See Code
+      - Node libraries, but no dependencies / files: Directly executable with Node / Bun 
+        - demos_list: sourceNode
+        - Display: Code
+        - Buttons: Download Code
+      - Dependencies / files: Executable after installation
+        - demos_list: sourceInstalled
+        - Display: Code
+        - Buttons: -
+        - Info: Run after installation in package directory with `node ...`
 -->
 
 <!-- see https://hh-lohmann.github.io/github-readme-demos-switch -->

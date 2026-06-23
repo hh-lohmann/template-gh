@@ -1,12 +1,10 @@
-/* Executable in browser */
-export { ...groupnameVariantname... } from './...groupnameVariantname....js'
+// @ts-check
 
-/* Executable with Node / Bun */
-export const downloadExec=[
-  './...groupnameVariantname....js'
-]
+/* Directly executable in browser */
+export * as sourceBrowser from './demos_sourceBrowser.js'
 
-/* Download only */
-export const downloadOnly=[
-  './...groupnameVariantname....js'
-]
+/* Directly executable with Node / Bun */
+export { sourceNode } from './demos_sourceNode.js' 
+
+/* Executable as part of installation */
+export { sourceInstalled } from './demos_sourceInstalled.js';
