@@ -104,16 +104,15 @@ const showSourcecode=function(elem,demo,type){
   fetch(`./${demo}.js`)
   .then(res=>res.text())
   .then(res=>{
-    console.log(res);
     const myChild=document.createElement('pre');
     myChild.innerText=res;
     myOutput.replaceChildren(myChild);
   })
   if(type==='sourceNode'){
-    myContent.innerText='Download this code and run it with Node / Bun';
+    myContent.innerHTML=`<a href="./${demo}.js">Download this code</a> and run it with Node / Bun`;
   }
   if(type==='sourceInstalled'){
-    myContent.innerText='This code is part of the installed package';
+    myContent.innerHTML=`This code requires <a href="#" onclick="document.querySelector(\'#github_readme_demos_switch>a\').click();">predefined-test-files</a> to be installed. <a href="./${demo}.js">Download the code</a> and run it with Node / Bun`;
   }
 }
 
