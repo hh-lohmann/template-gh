@@ -15,7 +15,7 @@ Choose one of the following:
     * Creates repo on GitHub that can be cloned locally later
     * Branch and remote name by GitHub defaults
 
-  * With GitHub CLI [gh repo create](#github-gh-cli-repo-create):
+  * With GitHub CLI [gh's repo create](#github-gh-cli-repo-create):
     ```shell
       gh repo create "name" "--private" | "--public" -p https://github.com/hh-lohmann/template-gh
     ```
@@ -39,18 +39,28 @@ Choose one of the following:
 
   * .gitignore
     * Do not touch if you do not know exactly what you are doing
+    * You may remove / comment out the line for files containing the key phrase "testo." that are regarded as ad hoc test files that should not go into the Git history
+
+  * demos
+    * Copy of [js-demos-scaffold-gh-pages](#npm-package-js-demos-scaffold-gh-pages)
+    * See local [scaffold README](./demos/00____README____.md)
+
+  * index.js
+    * Placeholder for an npm package index.js connected to a `types.d.ts` via Typescript JSDoc and `// @ts-check
+
+  * ISSUES.json
+    * TODO / Task Tracking / Planning for creating / maintaining the actual project
+    * No fixed entry structure, but always programmatically parsable due to being JSON
+      * Suggested are entries at the end for "References" and "__REROUTE", the latter for entries linking old versions of changed names / identifiers to their new ones
 
   * LICENSE.txt---*
-    * LICENSE.txt files to apply per project content
+    * LICENSE.txt files to apply for the repo's content / purpose
     * Details see below
-   * Available variants:
+    * Available variants:
       * LICENSE.txt---MIT
-        * for software
-      * LICENSE.txt----Creative Commons CC-BY 4.0
-        * for articles, blog posts, etc.
-
-  * package.json
-    * Settings for npm project
+        * for software: MIT
+      * LICENSE.txt---CC-BY-4.0
+        * for articles, blog posts, etc.: Creative Commons CC-BY 4.0
 
   * markdown-assets
     * Assets for displaying Markdown, here: README.md
@@ -58,18 +68,17 @@ Choose one of the following:
     * Contains the endspacer.png for the [Endspacer](#endspacer-adjust-scrolling-and-focusing) utilized in README.md
     * Do not touch if you do not know exactly what you are doing
 
-  * demos
-    * Rough scaffold for demos for an npm software package
+  * package.json
+    * Settings for npm project
+
+  * README.md (this file)
 
   * tests
     * Folder to host tests for an npm software package
     * ...@:TODO create folder and at least dummy content
 
-  * ISSUES.json
-    * TODO / Task Tracking / Planning for creating / maintaining the actual project
-    * No fixed entry structure, but always programmatically parsable due to being JSON
-
-  * README.md (this file)
+  * types.d.ts
+    * Typescript types for index.js (see above)
 
 
 ## Adjust new repo
@@ -81,7 +90,7 @@ Choose one of the following:
       * e.g.: `Joe Doe`
     * `...email...` by your address (or whatever fits)
       * e.g.: `joe.doe@example.com`
-    * `...project-name...` with the name of your project = repo = npm-package
+    * `...repo-name...` with the name of your repo = npm-package
       * ! Must be a valid npm [package name](#npm-docs-package-name)
       * e.g.: `my-fantastic-project`
     * `...description...` with a one-line description for your project
@@ -92,18 +101,16 @@ Choose one of the following:
     * `...repo-owner...` with the GitHub user / organisation that hosts the repo
       * e.g.: `joe-doe`
     * `...project-title...` with an informal descriptive title for your project
-      * ! Not to confuse with `...project-name...`
+      * ! Not to confuse with `...repo-name...`
       * May be identical to `...description...` (if fitting)
       * e.g.: `Approach fantastic things without losing time for planning`
 
-  * LICENSE.txt:
-    * Note: exposing no license may hinder usage
-    * Choose appropriate LICENSE.txt---XY
-      * If the given options do not fit: Get alternative from https://choosealicense.com/
-      * Delete other LICENSE.txt--* files
-      * Over all files: replace placeholder `...license-shortname...` with XY
-      * Rename LICENSE.txt---XY to LICENSE.txt 
-    * ! Any other changes except of verbatim text may make LICENSE invalid
+  * Delete over all files all lines beginning with `>>>>>>>>>>`
+    * => RegExp `^>>>>>>>>>>[^\n]*\n`
+    * NB: Such lines should exist only in README.md, but "over all files" may be more convenient
+
+  * _config.yml
+    * Do not touch if you do not know exactly what you are doing
 
   * .gitignore
     * Add files / patterns
@@ -111,27 +118,39 @@ Choose one of the following:
     * ! Delete predefined files / patterns only if you know what you are doing
       * Note that superfluous entries are less harmful than missing ones
 
-  * package.json
-    * Should also be used for "meta information" if no publication for npm is planned
-    * "homepage" is predefined for the GitHub Pages rendering of the actual project since rich documentation often collides with the (sensible) restrictions in GitHub's repo view, so the Pages rendering is ofter the better entrance
-    * Adjust defaults if necessary
-    * ! Delete predefined entries only if you know what you are doing
-      * Note that superfluous entries are less harmful than missing ones
-
-  * markdown-assets
-    * Do not touch if you do not know exactly what you are doing
+  * demos
+    * Create demos as described in local [scaffold README](./demos/00____README____.md)  for [js-demos-scaffold-gh-pages](#npm-package-js-demos-scaffold-gh-pages)
 
   * ISSUES.json
     * Keep the entry `"i": "ISSUES"` meaning "is an ISSUES files"
     * Note that this file is meant for development only, you should delete it from "release" branches
 
+  * LICENSE.txt:
+    * Note: exposing no license may hinder usage
+    * Choose appropriate LICENSE.txt---XY
+      * If the given options do not fit: Get alternative from https://choosealicense.com/
+      * Delete other LICENSE.txt--* files
+      * Over all files: replace placeholder `...license-shortname...` with XY
+      * Rename LICENSE.txt---XY to LICENSE.txt
+    * ! Any other changes except of verbatim text may make LICENSE invalid
+
+  * package.json
+    * Should also be used for "meta information" if no publication for npm is planned
+    * "homepage" is predefined for the GitHub Pages rendering of the actual repo since rich documentation often collides with the (sensible) restrictions in GitHub's repo view, so the Pages rendering is ofter the better entrance
+    * Adjust defaults if necessary
+    * ! Delete predefined entries only if you know what you are doing
+      * Note that superfluous entries are less harmful than missing ones
+
   * README.md
     > The suggested structure here follows the well established [conventions man pages](#man-pages-conventions-for-writing-linux-man-pages)
     * Delete unused sections ("## XY")
-    * Replace `[...scope/path...]` placeholders with potential npm "@" scope (e.g. "@your-name/") or GitHub repo owner path (e.g. "your-name/") or delete them
+    * Replace `[...repo-owner......scope/path...]` placeholders with potential npm "@" scope (e.g. "@your-name/") or GitHub repo owner path (e.g. "your-name/") or delete them
     * Replace placeholders surrounded by `...` with content
     * Replace lines starting with `...` by content or delete them
     * Add sections, change order etc. according to your needs
+
+  * markdown-assets
+    * Do not touch if you do not know exactly what you are doing
 
 
 ## References
@@ -168,6 +187,10 @@ Choose one of the following:
 ### npm package: git-clone-to-new-repo
   * Clone Git repo to new one with no connections to the original
   * <https://hh-lohmann.github.io/git-clone-to-new-repo/>
+
+### npm package: js-demos-scaffold-gh-pages
+  * <https://hh-lohmann.github.io/js-demos-scaffold-gh-pages/>
+
 
 <!-- see https://hh-lohmann.github.io/html-endspacer -->
 <p id="endspacer" data-version="0.2.0" title="Endspacer - helps to align scrolling and positioning link targets | Scroll up to content or click / touch to jump to page top" align="center"><a href="#top"><img alt="Endspacer: './markdown-assets/endspacer.png' missing - see https://hh-lohmann.github.io/html-endspacer" src="./markdown-assets/endspacer.png" height="1000" width="100%"><br>[top]</a></p>

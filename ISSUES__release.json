@@ -1,0 +1,13 @@
+{
+  "i": "ISSUES",
+  "o": "...repo-name...",
+  "References": {
+    "#...shortname...": { "0": "... title ... ",
+      "note": { "0": "...note..." },
+      "url": { "0": "...url..." }
+    } 
+  },
+  "REROUTE": {
+    "#...old name / identifier ...": { "0": "#... new name / identifier ... "} 
+  }
+}

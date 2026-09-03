@@ -12,6 +12,9 @@
 #   - i.e. considering "." as part of filename, not like "extension only"
 
 
+# ad hoc tests
+*testo*.*
+
 # Deno JS runtime
 /.deno
 

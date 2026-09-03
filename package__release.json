@@ -1,0 +1,56 @@
+{
+  "name": "...repo-name...",
+  "description": "...description...",
+  "keywords": [],
+  "author": {
+    "name": "...author...",
+    "email": "...email..."
+  },
+  "version": "...version...",
+  "license": "...license-shortname...",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/...repo-owner.../...repo-name....git"
+  },
+  "bugs": "https://github.com/...repo-owner.../...repo-name.../issues",
+  "homepage": "https://...repo-owner....github.io/...repo-name...",
+  "type": "module",
+  "exports": {
+    "types": "./types.d.ts",
+    "default": "./index.js"
+  },
+  "devDependencies": {
+    "node-test-bootstrap": "node-test-bootstrap"
+  },
+  "ci_cd": {
+    "npm": {
+      "filters": [
+        [ "README.md", "/^###### [^\n]+\n/", "" ]
+      ],
+      "remove_onclick": [
+        [ "README.md", "github_readme_demos_switch" ]
+      ],
+      "copy": [
+        "markdown-assets/",
+        "LICENSE.txt",
+        "package.json",
+        "README.md"
+      ]
+    },
+    "release": {
+      "remove_onclick": [
+        "github_readme_demos_switch"
+      ],
+      "copy": [
+        "demos/",
+        "markdown-assets/",
+        "tests/",
+        "_config.yml",
+        ".gitignore",
+        "LICENSE.txt",
+        "package.json",
+        "README.md"
+      ]
+    }
+  }
+}

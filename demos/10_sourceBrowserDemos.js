@@ -4,4 +4,5 @@
 export const dummy=()=>{};
 
 /* Directly executable in browser */
-export { ...groupnameVariantname... } from './...groupnameVariantname....js'
+// Add as many "export" lines as needed
+export { ...purposeCase... } from './...purposeCase....js'

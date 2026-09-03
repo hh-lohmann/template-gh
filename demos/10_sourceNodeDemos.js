@@ -2,5 +2,5 @@
 
 /* Directly executable with Node / Bun */
 export const sourceNode=[
-  './...groupnameVariantname....js'
+  './...purposeCase....js'
 ]
