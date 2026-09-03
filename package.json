@@ -6,7 +6,7 @@
     "name": "hh lohmann",
     "email": "hh.lohmann@gmail.com"
   },
-  "version": "0.20.2-dev",
+  "version": "0.20.2-dev-ab7e7b38",
   "license": "MIT",
   "repository": {
     "type": "git",
@@ -14,7 +14,25 @@
   },
   "bugs": "https://github.com/hh-lohmann/template-gh/issues",
   "homepage": "https://hh-lohmann.github.io/template-gh",
+  "type": "module",
   "scripts": {
-    "release": "node ./release.js"
+    "release": "node ./dev-to-release.js"
+  },
+  "dev_to_release": {
+    "versioning": [
+      [ "README.md", "/\\nVersion: [0-9\\.]+\\n/, `\\nVersion: ${version}\\n`" ]
+    ],
+    "copy": [
+      [ "demos/" ],
+      [ "markdown-assets/" ],
+      [ "_config.yml" ],
+      [ ".gitignore" ],
+      [ "HOW-TO-TEMPLATE.md" ],
+      [ "ISSUES___release.json","ISSUES.json" ],
+      [ "LICENSE.txt----Creative Commons CC-BY 4.0" ],
+      [ "LICENSE.txt---MIT" ],
+      [ "package___release.json","package.json" ],
+      [ "README.md" ]
+    ]
   }
 }

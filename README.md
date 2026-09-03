@@ -6,6 +6,8 @@ Source: https://github.com/hh-lohmann/template-gh
 
 See HOW-TO-TEMPLATE.md in this repo
 
+Version: 0.20.2
+
 -->
 
 # ...project-title...
@@ -66,7 +68,22 @@ See HOW-TO-TEMPLATE.md in this repo
 
 ## Demo
 
-<!--???? Interactive use case(s) for exposed function(s) / executable(s) -->
+<!--???? Sources and / or interactive demos for use case(s)
+    - According to local requirements (dependencies, Node libraries, files):
+      - no locals requirements: Directly executable in browser
+        - demos_list: sourceBrowser
+        - Display: Demo output
+        - Buttons: Start Demo, See Code
+      - Node libraries, but no dependencies / files: Directly executable with Node / Bun 
+        - demos_list: sourceNode
+        - Display: Code
+        - Buttons: Download Code
+      - Dependencies / files: Executable after installation
+        - demos_list: sourceInstalled
+        - Display: Code
+        - Buttons: -
+        - Info: Run after installation in package directory with `node ...`
+-->
 
 <!-- see https://hh-lohmann.github.io/github-readme-demos-switch -->
 <p id="github_readme_demos_switch">

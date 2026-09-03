@@ -14,6 +14,10 @@
         "endspacer": { "0": "@:MOVE Endspacer => #85f5a24b"}
       },
       "not here": { "0": "Not possible in README.md: HTML script tags in Markdown are rendered as literal text in GitHub repo view (presumably for security)" }
+    },
+    "#9348a450 dev vs release files": { "0": "Distinguish same kind of files required 'real' for dev and 'empty' for template",
+      "#7d99904e package___release.json": { "0": "For package.json: Versionining and settings (e.g. dev dependencies) only in dev" },
+      "#969d5c15 ISSUES___release.json": { "0": "For ISSUES.json: Obvious" }
     }
   },
   "files": { "0": "@:RUNS Template files",
@@ -35,17 +39,17 @@
       "#b7c742b8": { "0": "@:DONE Remove section 'Errors'",
         "superfluous": { "0": "Errors to be presented to users => 'Return values', other ways for those to be presented to devs" }
       },
-      "#8a01f3da order": { "0": "@:DONE  README: section order: 'Details' after 'Installation'" },
-      "#a4dc8332 naming": { "0": "@:DONE  README: section names more modern with JSDoc terms: 'Options' => 'Parameters', 'Return values' => 'Returns'"},
+      "#8a01f3da order": { "0": "@:DONE README: section order: 'Details' after 'Installation'" },
+      "#a4dc8332 naming": { "0": "@:DONE README: section names more modern with JSDoc terms: 'Options' => 'Parameters', 'Return values' => 'Returns'"},
       "#9dbef4ac demo": { "0": "@:DONE Outsource explanation for demo release vs. dev switch" },
-      "#55f7c1eb naming": { "0": "@:DONE  README: section name 'See also' => 'References'",
+      "#55f7c1eb naming": { "0": "@:DONE README: section name 'See also' => 'References'",
         "reason": { "0": "'References' more neutral / general" }
       },
       "#900ce936 yarn": { "0": "@:DONE Info on installing with Yarn: details may depend on Yarn version",
         "downgrade": { "0": "@:DONE Downgrade Yarn in list to mark as special case" }
       },
       "#a5e685f3 cli vs. lib": { "0": "@:DONE Distinguish: project is CLI vs. library" },
-      "#94834024 section caution": { "0": "@:DONE  README: section 'Caution' if risky things are possible or implied" },
+      "#94834024 section caution": { "0": "@:DONE README: section 'Caution' if risky things are possible or implied" },
       "#73cd5fae pages switch": { "0": "@:DONE Direct link to GitHub Pages version for better UI" },
       "#70928530 readme license": { "0": "@:DONE README: section 'LICENSE'",
         "reason": { "0": "Only GitHub repo view displays license automated" },
@@ -57,8 +61,18 @@
         "Pages only": { "0": "@:SKIP Only in Pages view => if just link then OK also in repo view" }
       }
     },
-    "#32e99f99 ISSUES.json": { "0": "@:DONE ISSUES.json" },
-    "#5a674af4 package.json": { "0": "@:DONE package.json" },
+    "#32e99f99 ISSUES.json": { "0": "@:DONE ISSUES.json",
+      "#ISSUES___release.json": { "0": "To be copied from +#969d5c15 ISSUES___release.json by +#ab7e7b38 dev to release" },
+      "reroute": { "0": "@:WAIT Add '__REROUTE' as given entry",
+        "wait_for": { "0": "#jiobag-json-is_on_by_at_go" }
+      },
+      "references": { "0": "@:WAIT Add 'References' as given entry",
+        "wait_for": { "0": "#jiobag-json-is_on_by_at_go" }
+      }
+    },
+    "#5a674af4 package.json": { "0": "@:DONE package.json",
+      "package___release.json": { "0": "To be copied from +#7d99904e package___release.json by +#ab7e7b38 dev to release" }
+    },
     "#34487b8f LICENSE": { "0": "@:DONE LICENSE file template",
       "exact test": { "0": "! LICENSE is interpreted by GitHub what requires exact wording except of 'year' / 'author' slots, i.e. otherwise it is not regarded as a license, i.e. only Plaintext format and comments etc. are not possible",
         "plaintext only": { "0": "I.e. only Plaintext format and comments etc. are not possible" },
@@ -73,6 +87,21 @@
     },
     "#68c109bf markdown-assets": { "0": "@:DONE markdown-assets/endspacer.png for #html-endspacer",
       "how-to": { "0": "@:TODO Describe in HOW-TO-TEMPLATE.md" }
+    },
+    "#cc5d4005 demos": { "0": "@:RUNS Demos",
+      "concept": { "0": "@:RUNS Concept => see README, applied in #predefined-test-files" },
+      "node vs web": { "0": "! Using Node libraries makes web / browser demos impossible",
+       "no bug": { "0": "NB: Of course using Node libraries should be rather a bug than a necessity, e.g. file system operations" }
+      },
+      "not npm": { "0": "! +#e23418b6 No demos in npm version" },
+      "files": { "0": "@:RUNS Demos" },
+      "how-to": { "0": "@:TODO How-to" }
+    },
+    "#32d44bb2 index.js": { "0": "@:TODO index.js",
+      "reason": { "0": "NB: npm first + valuable to scaffold interdepencies to types.d.ts" }
+    },
+    "#615c18e7 types.d.ts": { "0": "@:TODO types.d.ts",
+      "reason": { "0": "NB: npm first + valuable to scaffold interdepencies to index.js" }
     }
   },
   "github": { "0": "@:DONE GitHub settings",
@@ -109,17 +138,31 @@
   "#fd129218 license short": { "0": "@:DONE README: License: license short name ('MIT' etc.) to simplify things" },
   "#85f5a24b endspacer": { "0": "@:DONE Add #html-endspacer" },
   "#caeabe61 readme-references": { "0": "@:DONE Add #readme-references => replacing informal approach" },
-  "#ab7e7b38 release script": { "0": "@:RUNS: npm script 'release'",
+  "#ab7e7b38 dev-to-release": { "0": "@:RUNS: npm script 'release' = 'dev-to-release.js'",
     "reason": { "0": "Automate steps to make a release version from a dev state",
       "reason": { "0": "Prevent forgetting things" }
     },
-    "no push": { "0": "! Not pushing, just copying to release worktree to review things there" },
+    "cf dev-to-npm": { "0": "Cf. +#e23418b6 dev-to-npm" },
+    "file name vs call": { "0": "! Different names for contextual clarity: npm call 'release', file name 'dev-to-release.js', internal 'dev_to_release'"},
+    "no push": { "0": "! Not pushing, just copying releasable state to release worktree to review things there" },
     "npm instead of shell": { "0": "npm instead of shell for portability" },
-    "package___release.json": { "0": "@:DONE 'package___release.json' as copy template for release 'package.json', 'package.json' in dev 'real'=> required for npm script" },
-    "ISSUES___release.json": { "0": "@:DONE 'ISSUES___release.json' as copy template for release 'ISSUES.json', 'ISSUES.json' in dev 'real' => required for npm script" },
-    "script": { "0": "@:RUNS Create script" },
-    "set version": { "0": "@:TODO Set version according to package.json to file / RegEx pair defined in package.json" },
-    "copy files": { "0": "@:TODO Copy files according to package.json" }
+    "package___release.json": { "0": "@:DONE Create +#7d99904e package___release.json" },
+    "ISSUES___release.json": { "0": "@:DONE Create +#969d5c15 ISSUES___release.json" },
+    "script": { "0": "@:RUNS Create script",
+      "set version": { "0": "@:TODO Set package.json.version to file / RegEx pair defined in package.json.dev_to_release.versioning" },
+      "copy files": { "0": "@:TODO Copy files according to package.json.dev_to_release.copy" }
+    }
+  },
+  "#e23418b6 dev-to-npm": { "0": "@:TODO npm script 'npm' = 'npm-to-release'",
+    "cf dev-to-release": { "0": "Cf. +#ab7e7b38 dev-to-release" },
+    "no demos": { "0": "@:TODO No demos in npm version",
+      "reason": { "0": "Keep installation size and complexity small" },
+      "gh pages": { "0": "GitHub Pages view (= project homepage) should be the place for demos" }
+    },
+    "no tests": { "0": "@:TODO No tests in npm version",
+      "reason": { "0": "Keep installation size and complexity small" },
+      "release": { "0": "Release should be the place for tests" }
+    }
   },
   "#aff59ced separate how-to": { "0": "@:DONE Move How-to from big comment at start of README.md to separate HOW-TO-TEMPLATE.md",
     "reason": { "0": "Due to growing length and complexity" },
@@ -160,18 +203,6 @@
       "how-to": { "0": "@:OBSL Add to HOW-TO-TEMPLATE => nothing to do" }
     }
   },
-  "References": { "0": "",
-    "#choosealicense-mit": { "0": "Choose a License: MIT License",
-      "url": "https://choosealicense.com/licenses/mit/"
-    },
-    "#github-gitignore-templates": { "0": "GitHub: A collection of .gitignore templates",
-      "url": "https://github.com/github/gitignore"
-    },
-    "#github-license-file": { "0": "",
-      "url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository#determining-the-location-of-your-license"
-    },
-    "#npm-contributing-packages": { "0": "npm Docs: Contributing packages to the registry",
-      "url": "https://docs.npmjs.com/packages-and-modules/contributing-packages-to-the-registry"
-    }
-  }
+  "References": {},
+  "__REROUTE": {}
 }

@@ -8,7 +8,7 @@
 # - Same files / patterns may be emitted by different sources
 # - Patterns are sorted by complete folders > single files
 #   - single files may have a folder path, so this order should make clearer "complete folder" or just "some file(s) in folder"
-# - dot files / folders are sorted before  regular files / folders
+# - dot files / folders are sorted before regular files / folders
 #   - i.e. considering "." as part of filename, not like "extension only"
 
 
