@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>
+    Demos: ...project-title...
+  </title>
+  <link rel="stylesheet" href="./demos.css">
+  <script type="module" src="./demos_run.js" defer></script>
+</head>
+<body>
+  <h1>
+    Demos for ...project-title...
+  </h1>
+  <!-- see https://hh-lohmann.github.io/github-readme-demos-switch -->
+  <p id="github_readme_demos_switch">
+    See <a href="https://...repo-owner....github.io/...project-name..."
+    onclick="if( location.hostname.replace( /\d/g, '' ).replaceAll( '.', '' ) === ''
+    || location.hostname === 'localhost' ){ this.href='/';
+    alert( 'Dev environment detected - switching to local version' ); }"
+    >main page</a> for general information about ...project-title...
+  </p>
+  <section class="demos">
+    <section class="group ...groupname...">
+      <h2>
+        Loading progress
+      </h2>
+      <div class="introNB">
+        Note: Not a main purpose, but demonstrates functionality
+      </div>
+      <section class="variant ...variantname...">
+        <h3>
+          ...variant title...
+        </h3>
+        <div class="demo">
+          <span class="placeholder">... loading ...</span>
+        </div>
+      </section>
+    </section>
+  </section>
+  <p class="endspacer"></p>
+</body>
+</html>
