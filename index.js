@@ -1,6 +1,6 @@
 // @ts-check
 
-/** @import { YourExport } from '...repo-name...' */
+/** @import { YourExport } from '...project-name...' */
 
 /** @type { YourExport } */
 export const yourExport = function( arg ){

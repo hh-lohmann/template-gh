@@ -1,5 +1,5 @@
 {
-  "name": "...repo-name...",
+  "name": "...project-name...",
   "description": "...description...",
   "keywords": [],
   "author": {
@@ -20,7 +20,7 @@
     "default": "./index.js"
   },
   "devDependencies": {
-    "node-test-bootstrap": "node-test-bootstrap"
+    "node-test-bootstrap": "^1.2.1"
   },
   "ci_cd": {
     "npm": {

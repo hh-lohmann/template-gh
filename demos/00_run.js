@@ -110,7 +110,7 @@ const showSourcecode=function(demoCanvas,demoName,demoType){
       myContent.appendChild(myBtn);
     }
     if(demoType==='sourceInstalled'){
-      myContent.innerHTML=`This code requires <a href="#" onclick="document.querySelector(\'#github_readme_demos_switch>a\').click();">...repo-name...</a> to be installed. `;
+      myContent.innerHTML=`This code requires <a href="#" onclick="document.querySelector(\'#github_readme_demos_switch>a\').click();">...project-name...</a> to be installed. `;
       myContent.appendChild(myBtn);
       myContent.appendChild(document.createTextNode(' to an appropriate environment'));
     }

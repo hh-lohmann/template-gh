@@ -84,26 +84,34 @@ Choose one of the following:
 ## Adjust new repo
 
   * **Over all files before anything else**: replace placeholders
-    * `...year...` by current year (or whatever fits)
+    * year: `...year...` by current year (or whatever fits)
       * e.g.: `2024`
-    * `...author...` by your name (or whatever fits)
+    * author: `...author...` by your name (or whatever fits)
       * e.g.: `Joe Doe`
-    * `...email...` by your address (or whatever fits)
+    * email: `...email...` by your address (or whatever fits)
       * e.g.: `joe.doe@example.com`
-    * `...repo-name...` with the name of your repo = npm-package
-      * ! Must be a valid npm [package name](#npm-docs-package-name)
+    * project-name: `...project-name...` with the name of your project
       * e.g.: `my-fantastic-project`
-    * `...description...` with a one-line description for your project
+      * Typically the same as "repo-name"
+      * For npm packages the package name
+        * ! Must be a valid npm [package name](#npm-docs-package-name)
+    * repo-name: `...repo-name...` with the name of the repo holding your project
+      * Typically the same as "project-name"
+    * description: `...description...` with a one-line description for your project
       * Must be suitable to be used in the [npm package registry](#npm-docs-registry)
       * e.g.: `Doing fantastic things, without necessity to hussle with planning`
-    * `...version...` by a valid [npm package version](#npm-docs-package-version)
+    * version: `...version...` by a valid [npm package version](#npm-docs-package-version)
       * e.g.: `5.0.23`
-    * `...repo-owner...` with the GitHub user / organisation that hosts the repo
+    * repo-owner: `...repo-owner...` with the GitHub user / organisation that hosts the repo
       * e.g.: `joe-doe`
-    * `...project-title...` with an informal descriptive title for your project
-      * ! Not to confuse with `...repo-name...`
-      * May be identical to `...description...` (if fitting)
-      * e.g.: `Approach fantastic things without losing time for planning`
+    * project-title: `...project-title...` with an informal descriptive title for your project
+      * ! Not to confuse with "project-name"
+      * May be identical to or a variant of
+        * project-name: `...project-name...`
+          * e.g. a not-npm compliant but more reader friendly version
+          * e.g. esp. for npm packages name of main export in camelCase
+        * description: `...description...` (if fitting)
+          * e.g.: `Approach fantastic things without losing time for planning`
 
   * Delete over all files all lines beginning with `>>>>>>>>>>`
     * => RegExp `^>>>>>>>>>>[^\n]*\n`

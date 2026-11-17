@@ -1,13 +1,13 @@
 {
   "i": "ISSUES",
-  "o": "...repo-name...",
+  "o": "...project-name...",
   "References": {
-    "#...shortname...": { "0": "... title ... ",
-      "note": { "0": "...note..." },
-      "url": { "0": "...url..." }
-    } 
+    "#---shortname---": { "0": "---title---",
+      "reason": { "0": "---reason---" },
+      "url": { "0": "---url---" }
+    }
   },
   "REROUTE": {
-    "#...old name / identifier ...": { "0": "#... new name / identifier ... "} 
+    "---#old-name---": { "0": "---#new-name---"}
   }
 }

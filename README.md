@@ -27,7 +27,7 @@ Version: 0.20.2
 
 ...description...
 
-*[...author... &lt;...email...&gt;](mailto:...email...?subject=...repo-name...)*
+*[...author... &lt;...email...&gt;](mailto:...email...?subject=...project-name...)*
 
 <!-- see https://hh-lohmann.github.io/github-readme-pages-switch -->
 <p align="center" id="github_readme_pages_switch" style="display:none;">
@@ -55,7 +55,7 @@ Version: 0.20.2
 
 <!--???? library, else delete -->
 ```js
-  import { ... } from '...repo-name...'
+  import { ... } from '...project-name...'
 ```
 
 <!--???? cli, else delete -->
@@ -80,12 +80,31 @@ Version: 0.20.2
 
 ... => parallel to or instead of [Parameters](#parameters)
 
-... settings file: e.g. package.json / dedicated file
-
 ... settings for exposed function(s) / executable(s)
 
-### ...setting...
-...setting-short-description...
+... settings file: e.g. package.json / dedicated file
+
+```json
+// package.json
+{
+  "version": "...",
+  "...project-name...": {
+    "...setting-name...": "...",
+    "...setting-name...": ...
+  },
+  "dependencies": {
+    "...": "..."
+  }
+}
+```
+
+
+### Possible Settings
+
+#### ...setting-name...
+<!--???? setting-type = string etc. -->
+...setting-type...: ...setting-description...
+  * Default: ...setting-default...
   * ...setting-detail...
 
 
@@ -123,13 +142,13 @@ Version: 0.20.2
     * link to [Referferences](#refeferences) for details
 -->
 
-* OS: ...Linux... ... version ... / ...Mac... ... version ... / ...Windows... ... version ...
-* Node ...version... / Bun ...version... / Deno ...version... / Browser ...version...
+* OS: ...Linux... ...linux-version... / ...Mac... ...mac-version... / ...Windows... ...windows-version...
+* Node ...node-version... / Bun ...bun-version... / Deno ...deno-version... / Browser ...browser-name-version...
 * npm packages *(will be installed together with current package, with pnpm only if missing)*
-  * [...name...](...#reference...): ...package.json-description...
+  * [...name...](...#reference...): ...dependency-description...
 * Installed system software / tools
-  * ...e.g. Git... ...version...
-  * [...e.g. Git...](...#reference...) ...v: ...package.json-description...
+  * [...e.g. Git...](...#reference...) ...git-version...: ...dependency-description...
+
 
 
 ## Installation
@@ -145,19 +164,19 @@ Pick for your preferred package manager:
 <!--???? add " -g" for cli -->
 <!--???? add " -D" for dev dependency -->
 ```shell
-  npm i [...scope/path...]...repo-name...
+  npm i [...scope/path...]...project-name...
 ```
 
 <!--???? add " -g" for cli -->
 <!--???? add " -D" for dev dependency -->
 ```shell
-  pnpm i [...scope/path...]...repo-name...
+  pnpm i [...scope/path...]...project-name...
 ```
 
 <!--???? add " -g" for cli -->
 <!--???? add " -d" for dev dependency -->
 ```shell
-  bun i [...scope/path...]...repo-name...
+  bun i [...scope/path...]...project-name...
 ```
 
 <!--???? add " -D" for dev dependency -->
@@ -165,7 +184,7 @@ Pick for your preferred package manager:
   # For Yarn you should double check docs for your and / or
   # current Yarn version, newer versions do not treat `i package_name`
   # as an alias for `add ...` and exclude global installations
-  yarn add [...scope/path...]...repo-name...
+  yarn add [...scope/path...]...project-name...
 ```
 
 
