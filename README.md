@@ -21,7 +21,7 @@ Version: 0.20.2
 
 -->
 
-###### npm package
+###### ...intent...
 
 # ...project-title...
 

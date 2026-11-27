@@ -84,6 +84,8 @@ Choose one of the following:
 ## Adjust new repo
 
   * **Over all files before anything else**: replace placeholders
+    * intent: `...intent...` by intent for / category of project
+      * e.g.: `npm package`, `JavaScript function`, `PHP script`, `Log`, `Concept`, `Memo`
     * year: `...year...` by current year (or whatever fits)
       * e.g.: `2024`
     * author: `...author...` by your name (or whatever fits)
